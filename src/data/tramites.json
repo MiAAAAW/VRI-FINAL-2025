@@ -1,0 +1,673 @@
+{
+  "summary": {
+    "totalTramites": 34129,
+    "periodo": "21 Abril 2016 - 13 Octubre 2025",
+    "periodoInicio": "2016-04-21",
+    "periodoFin": "2025-10-13",
+    "tramitesActivos": 14409,
+    "tiposActivos": [
+      {
+        "tipo": "Tipo 3",
+        "nombre": "Etapa de Sustentaci�n",
+        "total": 9837,
+        "descripcion": "Sistema de Sustentaci�n de tesis (2016-2025, descontinuado)"
+      },
+      {
+        "tipo": "Tipo 1",
+        "nombre": "Etapa de Proyectos",
+        "total": 3201,
+        "descripcion": "Etapa de Proyectos de proyectos de tesis (2023-2025)"
+      },
+      {
+        "tipo": "Tipo 2",
+        "nombre": "Etapa de Borradores",
+        "total": 1371,
+        "descripcion": "Etapa de Borradores - etapa de borrador (2022-2025)"
+      }
+    ],
+    "tiposOtros": [
+      {
+        "tipo": "Tipo 0",
+        "nombre": "En Proceso",
+        "total": 15816,
+        "descripcion": "Trámites en proceso inicial"
+      },
+      {
+        "tipo": "Tipo -2",
+        "nombre": "Otros Trámites",
+        "total": 2918,
+        "descripcion": "Otros tipos de trámites administrativos"
+      },
+      {
+        "tipo": "Otros",
+        "nombre": "Varios",
+        "total": 986,
+        "descripcion": "Trámites de categorías varias"
+      }
+    ]
+  },
+  "byYear": [
+    {
+      "year": 2016,
+      "total": 1128,
+      "tipo3": 667,
+      "tipo1": 0,
+      "tipo2": 0,
+      "tipo0": 170,
+      "tipoMinus2": 288,
+      "otros": 3,
+      "activosTotal": 667,
+      "percentage": {
+        "tipo3": 59.1,
+        "tipo1": 0,
+        "tipo2": 0
+      }
+    },
+    {
+      "year": 2017,
+      "total": 3108,
+      "tipo3": 1464,
+      "tipo1": 0,
+      "tipo2": 0,
+      "tipo0": 1388,
+      "tipoMinus2": 254,
+      "otros": 2,
+      "activosTotal": 1464,
+      "percentage": {
+        "tipo3": 47.1,
+        "tipo1": 0,
+        "tipo2": 0
+      }
+    },
+    {
+      "year": 2018,
+      "total": 3098,
+      "tipo3": 1548,
+      "tipo1": 0,
+      "tipo2": 0,
+      "tipo0": 1195,
+      "tipoMinus2": 355,
+      "otros": 0,
+      "activosTotal": 1548,
+      "percentage": {
+        "tipo3": 50.0,
+        "tipo1": 0,
+        "tipo2": 0
+      },
+      "highlight": "Año con más tesis Tipo 3 registradas"
+    },
+    {
+      "year": 2019,
+      "total": 3914,
+      "tipo3": 1212,
+      "tipo1": 0,
+      "tipo2": 0,
+      "tipo0": 1893,
+      "tipoMinus2": 808,
+      "otros": 1,
+      "activosTotal": 1212,
+      "percentage": {
+        "tipo3": 31.0,
+        "tipo1": 0,
+        "tipo2": 0
+      }
+    },
+    {
+      "year": 2020,
+      "total": 1369,
+      "tipo3": 443,
+      "tipo1": 0,
+      "tipo2": 0,
+      "tipo0": 693,
+      "tipoMinus2": 231,
+      "otros": 2,
+      "activosTotal": 443,
+      "percentage": {
+        "tipo3": 32.4,
+        "tipo1": 0,
+        "tipo2": 0
+      },
+      "highlight": "Año con menos trámites (pandemia COVID-19)"
+    },
+    {
+      "year": 2021,
+      "total": 2732,
+      "tipo3": 976,
+      "tipo1": 0,
+      "tipo2": 0,
+      "tipo0": 1288,
+      "tipoMinus2": 353,
+      "otros": 115,
+      "activosTotal": 976,
+      "percentage": {
+        "tipo3": 35.7,
+        "tipo1": 0,
+        "tipo2": 0
+      }
+    },
+    {
+      "year": 2022,
+      "total": 4568,
+      "tipo3": 1347,
+      "tipo1": 0,
+      "tipo2": 9,
+      "tipo0": 2238,
+      "tipoMinus2": 250,
+      "otros": 724,
+      "activosTotal": 1356,
+      "percentage": {
+        "tipo3": 99.3,
+        "tipo1": 0,
+        "tipo2": 0.7
+      },
+      "highlight": "Inicio de transición al nuevo sistema"
+    },
+    {
+      "year": 2023,
+      "total": 4608,
+      "tipo3": 1289,
+      "tipo1": 218,
+      "tipo2": 435,
+      "tipo0": 2385,
+      "tipoMinus2": 142,
+      "otros": 139,
+      "activosTotal": 1942,
+      "percentage": {
+        "tipo3": 66.4,
+        "tipo1": 11.2,
+        "tipo2": 22.4
+      },
+      "highlight": "Inicio sistema nuevo (Tipo 1 y 2)"
+    },
+    {
+      "year": 2024,
+      "total": 6497,
+      "tipo3": 877,
+      "tipo1": 1443,
+      "tipo2": 856,
+      "tipo0": 3089,
+      "tipoMinus2": 232,
+      "otros": 0,
+      "activosTotal": 3176,
+      "percentage": {
+        "tipo3": 27.6,
+        "tipo1": 45.4,
+        "tipo2": 26.9
+      },
+      "highlight": "Sistema mixto - transición completa"
+    },
+    {
+      "year": 2025,
+      "total": 3107,
+      "tipo3": 14,
+      "tipo1": 1540,
+      "tipo2": 71,
+      "tipo0": 1477,
+      "tipoMinus2": 5,
+      "otros": 0,
+      "activosTotal": 1625,
+      "percentage": {
+        "tipo3": 0.9,
+        "tipo1": 94.7,
+        "tipo2": 4.4
+      },
+      "highlight": "Sistema nuevo dominante (hasta octubre)",
+      "partial": true,
+      "note": "Datos hasta octubre 2025"
+    }
+  ],
+  "tipo3": {
+    "nombre": "Etapa de Sustentaci�n",
+    "descripcion": "Sistema de Sustentaci�n de gestión de tesis de grado (2016-2025). Sistema descontinuado, última tesis registrada en mayo 2025.",
+    "totalRegistradas": 9837,
+    "completadas": 9340,
+    "enProceso": 290,
+    "pendientesSustentar": 14,
+    "tasaCompletitud": 94.95,
+    "tasaSustentacion": 99.68,
+    "ultimaRegistrada": "2025-05-07",
+    "byYear": [
+      {
+        "year": 2016,
+        "total": 667,
+        "estado14": 667,
+        "estado0": 0,
+        "estados1a6": 0,
+        "estados10a13": 0,
+        "especiales": 0
+      },
+      {
+        "year": 2017,
+        "total": 1464,
+        "estado14": 1425,
+        "estado0": 0,
+        "estados1a6": 20,
+        "estados10a13": 15,
+        "especiales": 4
+      },
+      {
+        "year": 2018,
+        "total": 1548,
+        "estado14": 1090,
+        "estado0": 290,
+        "estados1a6": 110,
+        "estados10a13": 58,
+        "especiales": 0,
+        "highlight": "Año con más tesis registradas y único con tesis en proceso"
+      },
+      {
+        "year": 2019,
+        "total": 1212,
+        "estado14": 1212,
+        "estado0": 0,
+        "estados1a6": 0,
+        "estados10a13": 0,
+        "especiales": 0
+      },
+      {
+        "year": 2020,
+        "total": 443,
+        "estado14": 443,
+        "estado0": 0,
+        "estados1a6": 0,
+        "estados10a13": 0,
+        "especiales": 0
+      },
+      {
+        "year": 2021,
+        "total": 976,
+        "estado14": 976,
+        "estado0": 0,
+        "estados1a6": 0,
+        "estados10a13": 0,
+        "especiales": 0
+      },
+      {
+        "year": 2022,
+        "total": 1347,
+        "estado14": 1347,
+        "estado0": 0,
+        "estados1a6": 0,
+        "estados10a13": 0,
+        "especiales": 0
+      },
+      {
+        "year": 2023,
+        "total": 1289,
+        "estado14": 1289,
+        "estado0": 0,
+        "estados1a6": 0,
+        "estados10a13": 0,
+        "especiales": 0
+      },
+      {
+        "year": 2024,
+        "total": 877,
+        "estado14": 877,
+        "estado0": 0,
+        "estados1a6": 0,
+        "estados10a13": 0,
+        "especiales": 0
+      },
+      {
+        "year": 2025,
+        "total": 14,
+        "estado14": 14,
+        "estado0": 0,
+        "estados1a6": 0,
+        "estados10a13": 0,
+        "especiales": 0
+      }
+    ],
+    "estados": [
+      {
+        "estado": 14,
+        "nombre": "Sustentación Completada",
+        "total": 9340,
+        "percentage": 94.95,
+        "descripcion": "Tesis que llegaron a sustentación"
+      },
+      {
+        "estado": 0,
+        "nombre": "En Proceso",
+        "total": 290,
+        "percentage": 2.95,
+        "descripcion": "Tesis en proceso (todas de 2018)"
+      },
+      {
+        "estado": 4,
+        "nombre": "En Revisión de Jurados",
+        "total": 48,
+        "percentage": 0.49,
+        "descripcion": "Proyecto en revisión por jurados"
+      },
+      {
+        "estado": 6,
+        "nombre": "Proyecto Aprobado",
+        "total": 37,
+        "percentage": 0.38,
+        "descripcion": "Proyecto aprobado para ejecución"
+      },
+      {
+        "estado": 12,
+        "nombre": "Borrador en Revisión",
+        "total": 24,
+        "percentage": 0.24,
+        "descripcion": "Borrador siendo revisado"
+      },
+      {
+        "estado": 13,
+        "nombre": "Reunión Dictamen",
+        "total": 18,
+        "percentage": 0.18,
+        "descripcion": "En reunión de dictamen"
+      },
+      {
+        "estado": 5,
+        "nombre": "Archivo Corregido",
+        "total": 17,
+        "percentage": 0.17,
+        "descripcion": "Archivo corregido subido"
+      },
+      {
+        "estado": 10,
+        "nombre": "Habilitar Borrador",
+        "total": 16,
+        "percentage": 0.16,
+        "descripcion": "Habilitación de etapa borrador"
+      }
+    ],
+    "estadosEspeciales": {
+      "descripcion": "Estados atípicos encontrados en años 2017-2018",
+      "total": 4,
+      "detalles": [
+        {
+          "estado": 30,
+          "total": 3,
+          "descripcion": "Casos especiales no clasificados"
+        },
+        {
+          "estado": -1,
+          "total": 1,
+          "descripcion": "Tesis con renuncia"
+        }
+      ]
+    }
+  },
+  "tipo1": {
+    "nombre": "Etapa de Proyectos",
+    "descripcion": "Sistema nuevo para gestión de proyectos de tesis (2023-2025). Sistema principal activo, centrado en aprobación de proyectos.",
+    "totalRegistradas": 3201,
+    "proyectosAprobados": 2388,
+    "enRevision": 598,
+    "tasaAprobacion": 74.6,
+    "periodoActivo": "2023-2025",
+    "crecimiento": {
+      "year2023": 218,
+      "year2024": 1443,
+      "year2025": 1540,
+      "incremento2023a2024": 561.9,
+      "incremento2024a2025": 6.7
+    },
+    "byYear": [
+      {
+        "year": 2023,
+        "total": 218,
+        "estado6": 218,
+        "estado4": 0,
+        "estado5": 0,
+        "estado3": 0,
+        "estado2": 0,
+        "estado1": 0,
+        "tasaEstado6": 100.0,
+        "note": "Sistema estabilizado desde el inicio"
+      },
+      {
+        "year": 2024,
+        "total": 1443,
+        "estado6": 1305,
+        "estado4": 135,
+        "estado5": 3,
+        "estado3": 0,
+        "estado2": 0,
+        "estado1": 0,
+        "tasaEstado6": 90.4
+      },
+      {
+        "year": 2025,
+        "total": 1540,
+        "estado6": 865,
+        "estado4": 463,
+        "estado5": 81,
+        "estado3": 59,
+        "estado2": 29,
+        "estado1": 43,
+        "tasaEstado6": 56.2,
+        "note": "Muchas tesis aún en proceso (hasta octubre)"
+      }
+    ],
+    "estados": [
+      {
+        "estado": 6,
+        "nombre": "Proyecto Aprobado",
+        "total": 2388,
+        "percentage": 74.6,
+        "descripcion": "Proyecto aprobado - listo para ejecución de tesis"
+      },
+      {
+        "estado": 4,
+        "nombre": "En Revisión de Jurados",
+        "total": 598,
+        "percentage": 18.7,
+        "descripcion": "Proyecto siendo revisado por jurados"
+      },
+      {
+        "estado": 5,
+        "nombre": "Archivo Corregido Subido",
+        "total": 84,
+        "percentage": 2.6,
+        "descripcion": "Archivo corregido después de observaciones"
+      },
+      {
+        "estado": 3,
+        "nombre": "Listo para Sorteo",
+        "total": 59,
+        "percentage": 1.8,
+        "descripcion": "Listo para sorteo de jurados"
+      },
+      {
+        "estado": 1,
+        "nombre": "Carga de Proyecto",
+        "total": 43,
+        "percentage": 1.3,
+        "descripcion": "Etapa inicial - carga de proyecto"
+      },
+      {
+        "estado": 2,
+        "nombre": "Director Revisa",
+        "total": 29,
+        "percentage": 0.9,
+        "descripcion": "Director de tesis está revisando"
+      }
+    ]
+  },
+  "tipo2": {
+    "nombre": "Etapa de Borradores",
+    "descripcion": "Sistema nuevo para gestión de borradores de tesis (2022-2025). Posible descontinuación en 2025.",
+    "totalRegistradas": 1371,
+    "enEtapaBorrador": 1342,
+    "tasaBorrador": 97.9,
+    "periodoActivo": "2022-2025",
+    "statusAlert": "Caída significativa en 2025 (92%) - posible descontinuación",
+    "byYear": [
+      {
+        "year": 2022,
+        "total": 9,
+        "estado12": 7,
+        "estado10": 0,
+        "estado11": 0,
+        "estado13": 1,
+        "estado6": 1
+      },
+      {
+        "year": 2023,
+        "total": 435,
+        "estado12": 256,
+        "estado10": 171,
+        "estado11": 4,
+        "estado13": 4,
+        "estado6": 0
+      },
+      {
+        "year": 2024,
+        "total": 856,
+        "estado12": 415,
+        "estado10": 426,
+        "estado11": 12,
+        "estado13": 3,
+        "estado6": 0,
+        "highlight": "Año pico del sistema Tipo 2"
+      },
+      {
+        "year": 2025,
+        "total": 71,
+        "estado12": 27,
+        "estado10": 40,
+        "estado11": 4,
+        "estado13": 0,
+        "estado6": 0,
+        "highlight": "Caída del 92% respecto a 2024"
+      }
+    ],
+    "estados": [
+      {
+        "estado": 12,
+        "nombre": "Borrador en Revisión",
+        "total": 705,
+        "percentage": 51.4,
+        "descripcion": "Borrador siendo revisado por jurados"
+      },
+      {
+        "estado": 10,
+        "nombre": "Habilitar Etapa Borrador",
+        "total": 637,
+        "percentage": 46.5,
+        "descripcion": "Habilitación para etapa de borrador"
+      },
+      {
+        "estado": 11,
+        "nombre": "Borrador Cargado",
+        "total": 20,
+        "percentage": 1.5,
+        "descripcion": "Borrador de tesis cargado en sistema"
+      },
+      {
+        "estado": 13,
+        "nombre": "Reunión de Dictamen",
+        "total": 8,
+        "percentage": 0.6,
+        "descripcion": "En reunión de dictamen del borrador"
+      },
+      {
+        "estado": 6,
+        "nombre": "Proyecto Aprobado",
+        "total": 1,
+        "percentage": 0.1,
+        "descripcion": "Proyecto aprobado (caso atípico)"
+      }
+    ]
+  },
+  "transicionSistema": {
+    "descripcion": "Evolución del sistema de gestión de tesis desde Sistema de Sustentaci�n a nuevo sistema",
+    "etapas": [
+      {
+        "periodo": "2016-2022",
+        "nombre": "Sistema de Sustentaci�n Dominante",
+        "caracteristicas": "Sistema Tipo 3 como único método de gestión de tesis"
+      },
+      {
+        "periodo": "2022",
+        "nombre": "Inicio de Transición",
+        "caracteristicas": "Primeros 9 registros de Tipo 2, sistema experimental"
+      },
+      {
+        "periodo": "2023",
+        "nombre": "Implementación Dual",
+        "caracteristicas": "Inicio de Tipo 1 (218) y consolidación de Tipo 2 (435)"
+      },
+      {
+        "periodo": "2024",
+        "nombre": "Sistema Mixto",
+        "caracteristicas": "Convivencia de tres sistemas: Tipo 3 (27.6%), Tipo 1 (45.4%), Tipo 2 (26.9%)"
+      },
+      {
+        "periodo": "2025",
+        "nombre": "Nuevo Sistema Dominante",
+        "caracteristicas": "Tipo 1 domina con 94.7%, Tipo 3 prácticamente descontinuado (0.9%)"
+      }
+    ],
+    "porcentajesPorAno": [
+      {
+        "year": 2022,
+        "tipo3Pct": 99.3,
+        "tipo1Pct": 0.0,
+        "tipo2Pct": 0.7,
+        "totalActivos": 1356
+      },
+      {
+        "year": 2023,
+        "tipo3Pct": 66.4,
+        "tipo1Pct": 11.2,
+        "tipo2Pct": 22.4,
+        "totalActivos": 1942
+      },
+      {
+        "year": 2024,
+        "tipo3Pct": 27.6,
+        "tipo1Pct": 45.4,
+        "tipo2Pct": 26.9,
+        "totalActivos": 3176
+      },
+      {
+        "year": 2025,
+        "tipo3Pct": 0.9,
+        "tipo1Pct": 94.7,
+        "tipo2Pct": 4.4,
+        "totalActivos": 1625
+      }
+    ]
+  },
+  "insights": [
+    {
+      "type": "warning",
+      "title": "Diferencia entre Registro y Sustentación",
+      "description": "Las tesis se REGISTRAN un año pero se SUSTENTAN típicamente 1-3 años después. El año de registro indica cuándo ingresaron al sistema, no cuándo completaron el proceso."
+    },
+    {
+      "type": "success",
+      "title": "Reducción de Backlog en 2024",
+      "description": "2024 tuvo 2,157 sustentaciones (doble que 2023), indicando un esfuerzo masivo para reducir el backlog de tesis pendientes."
+    },
+    {
+      "type": "info",
+      "title": "Transición Exitosa al Nuevo Sistema",
+      "description": "En 2025, el 94.7% de los trámites son del nuevo sistema (Tipo 1), demostrando una transición exitosa desde el Sistema de Sustentaci�n."
+    },
+    {
+      "type": "warning",
+      "title": "Descontinuación de Tipo 2",
+      "description": "El sistema Tipo 2 cayó un 92% en 2025 (solo 71 registros vs 856 en 2024), sugiriendo posible descontinuación o redefinición del sistema."
+    },
+    {
+      "type": "info",
+      "title": "2018: Año Atípico",
+      "description": "2018 fue el año con más tesis Tipo 3 registradas (1,548) y el único año con 290 tesis en estado 'En Proceso', mostrando una situación excepcional."
+    }
+  ],
+  "metadata": {
+    "analysisDate": "2025-10-20",
+    "dataSource": "vriunap_pilar3",
+    "totalYears": 10,
+    "activeSystem": "Sistema Tipo 1 (Principal)"
+  }
+}

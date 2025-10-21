@@ -1,0 +1,717 @@
+{
+  "descripcion": "Datos pre-procesados para gráficos y visualizaciones del dashboard",
+  "graficos": {
+    "tramitesPorAnoLinea": {
+      "titulo": "Evolución de Trámites por Etapa (2016-2025)",
+      "tipo": "line-chart",
+      "nota": "Tipo 1: Proyectos (Iter 1-2) | Tipo 2: Borradores (Iter 3-4) | Tipo 3: Sustentación (Iter 5)",
+      "datos": [
+        {
+          "year": "2016",
+          "Tipo 1": 1084,
+          "Tipo 2": 776,
+          "Tipo 3": 66,
+          "Total": 1926
+        },
+        {
+          "year": "2017",
+          "Tipo 1": 3399,
+          "Tipo 2": 2291,
+          "Tipo 3": 736,
+          "Total": 6426
+        },
+        {
+          "year": "2018",
+          "Tipo 1": 3358,
+          "Tipo 2": 2753,
+          "Tipo 3": 1098,
+          "Total": 7209
+        },
+        {
+          "year": "2019",
+          "Tipo 1": 4026,
+          "Tipo 2": 2618,
+          "Tipo 3": 989,
+          "Total": 7633
+        },
+        {
+          "year": "2020",
+          "Tipo 1": 1952,
+          "Tipo 2": 1627,
+          "Tipo 3": 689,
+          "Total": 4268
+        },
+        {
+          "year": "2021",
+          "Tipo 1": 2938,
+          "Tipo 2": 2005,
+          "Tipo 3": 702,
+          "Total": 5645
+        },
+        {
+          "year": "2022",
+          "Tipo 1": 4912,
+          "Tipo 2": 2747,
+          "Tipo 3": 1014,
+          "Total": 8673
+        },
+        {
+          "year": "2023",
+          "Tipo 1": 4889,
+          "Tipo 2": 2964,
+          "Tipo 3": 1077,
+          "Total": 8930
+        },
+        {
+          "year": "2024",
+          "Tipo 1": 6822,
+          "Tipo 2": 4239,
+          "Tipo 3": 2157,
+          "Total": 13218
+        },
+        {
+          "year": "2025",
+          "Tipo 1": 3543,
+          "Tipo 2": 2992,
+          "Tipo 3": 1015,
+          "Total": 7550
+        }
+      ],
+      "colores": {
+        "Tipo 3": "#ef4444",
+        "Tipo 1": "#ec4899",
+        "Tipo 2": "#f59e0b",
+        "Otros": "#6b7280",
+        "Total": "#a855f7"
+      }
+    },
+    "tramitesPorAnoBarrasApiladas": {
+      "titulo": "Composición de Trámites por Etapa y Año",
+      "tipo": "stacked-bar-chart",
+      "nota": "Tipo 1: Proyectos | Tipo 2: Borradores | Tipo 3: Sustentación",
+      "datos": [
+        {
+          "year": "2016",
+          "Tipo 3": 667,
+          "Tipo 0": 170,
+          "Tipo -2": 288,
+          "Otros": 3
+        },
+        {
+          "year": "2017",
+          "Tipo 3": 1464,
+          "Tipo 0": 1388,
+          "Tipo -2": 254,
+          "Otros": 2
+        },
+        {
+          "year": "2018",
+          "Tipo 3": 1548,
+          "Tipo 0": 1195,
+          "Tipo -2": 355,
+          "Otros": 0
+        },
+        {
+          "year": "2019",
+          "Tipo 3": 1212,
+          "Tipo 0": 1893,
+          "Tipo -2": 808,
+          "Otros": 1
+        },
+        {
+          "year": "2020",
+          "Tipo 3": 443,
+          "Tipo 0": 693,
+          "Tipo -2": 231,
+          "Otros": 2
+        },
+        {
+          "year": "2021",
+          "Tipo 3": 976,
+          "Tipo 0": 1288,
+          "Tipo -2": 353,
+          "Otros": 115
+        },
+        {
+          "year": "2022",
+          "Tipo 3": 1347,
+          "Tipo 1": 0,
+          "Tipo 2": 9,
+          "Tipo 0": 2238,
+          "Tipo -2": 250,
+          "Otros": 724
+        },
+        {
+          "year": "2023",
+          "Tipo 3": 1289,
+          "Tipo 1": 218,
+          "Tipo 2": 435,
+          "Tipo 0": 2385,
+          "Tipo -2": 142,
+          "Otros": 139
+        },
+        {
+          "year": "2024",
+          "Tipo 3": 877,
+          "Tipo 1": 1443,
+          "Tipo 2": 856,
+          "Tipo 0": 3089,
+          "Tipo -2": 232,
+          "Otros": 0
+        },
+        {
+          "year": "2025",
+          "Tipo 3": 14,
+          "Tipo 1": 1540,
+          "Tipo 2": 71,
+          "Tipo 0": 1477,
+          "Tipo -2": 5,
+          "Otros": 0
+        }
+      ]
+    },
+    "sustentacionesPorAno": {
+      "titulo": "Sustentaciones de Tesis por Año (Verificado MySQL)",
+      "tipo": "bar-chart",
+      "datos": [
+        {
+          "year": "2016",
+          "sustentaciones": 34,
+          "crecimiento": null
+        },
+        {
+          "year": "2017",
+          "sustentaciones": 810,
+          "crecimiento": 2282.4
+        },
+        {
+          "year": "2018",
+          "sustentaciones": 1108,
+          "crecimiento": 36.8
+        },
+        {
+          "year": "2019",
+          "sustentaciones": 968,
+          "crecimiento": -12.6
+        },
+        {
+          "year": "2020",
+          "sustentaciones": 671,
+          "crecimiento": -30.7
+        },
+        {
+          "year": "2021",
+          "sustentaciones": 701,
+          "crecimiento": 4.5
+        },
+        {
+          "year": "2022",
+          "sustentaciones": 1015,
+          "crecimiento": 44.8
+        },
+        {
+          "year": "2023",
+          "sustentaciones": 1072,
+          "crecimiento": 5.6
+        },
+        {
+          "year": "2024",
+          "sustentaciones": 2162,
+          "crecimiento": 101.7,
+          "highlight": true,
+          "recordHistorico": true
+        },
+        {
+          "year": "2025*",
+          "sustentaciones": 1003,
+          "crecimiento": -53.6,
+          "parcial": true
+        }
+      ],
+      "color": "#8b5cf6",
+      "fuenteVerificacion": "MySQL vriunap_pilar3.tessustens"
+    },
+    "transicionSistema": {
+      "titulo": "Distribución de Trámites por Etapa (% Trámites Activos)",
+      "tipo": "stacked-area-chart",
+      "nota": "Tipo 1: Proyectos | Tipo 2: Borradores | Tipo 3: Sustentación",
+      "datos": [
+        {
+          "year": "2022",
+          "Tipo 3": 99.3,
+          "Tipo 1": 0.0,
+          "Tipo 2": 0.7
+        },
+        {
+          "year": "2023",
+          "Tipo 3": 66.4,
+          "Tipo 1": 11.2,
+          "Tipo 2": 22.4
+        },
+        {
+          "year": "2024",
+          "Tipo 3": 27.6,
+          "Tipo 1": 45.4,
+          "Tipo 2": 26.9
+        },
+        {
+          "year": "2025",
+          "Tipo 3": 0.9,
+          "Tipo 1": 94.7,
+          "Tipo 2": 4.4
+        }
+      ]
+    },
+    "estadosTipo3": {
+      "titulo": "Distribución de Estados - Tipo 3 (Etapa Sustentación)",
+      "tipo": "pie-chart",
+      "datos": [
+        {
+          "name": "Sustentación Completada",
+          "value": 9340,
+          "percentage": 94.95,
+          "color": "#e879f9"
+        },
+        {
+          "name": "En Proceso",
+          "value": 290,
+          "percentage": 2.95,
+          "color": "#f59e0b"
+        },
+        {
+          "name": "En Revisión Jurados",
+          "value": 48,
+          "percentage": 0.49,
+          "color": "#ec4899"
+        },
+        {
+          "name": "Proyecto Aprobado",
+          "value": 37,
+          "percentage": 0.38,
+          "color": "#8b5cf6"
+        },
+        {
+          "name": "Otros Estados",
+          "value": 122,
+          "percentage": 1.24,
+          "color": "#6b7280"
+        }
+      ]
+    },
+    "estadosTipo1": {
+      "titulo": "Distribución de Estados - Tipo 1 (Etapa Proyectos)",
+      "tipo": "pie-chart",
+      "datos": [
+        {
+          "name": "Proyecto Aprobado",
+          "value": 2388,
+          "percentage": 74.6,
+          "color": "#e879f9"
+        },
+        {
+          "name": "En Revisión Jurados",
+          "value": 598,
+          "percentage": 18.7,
+          "color": "#f59e0b"
+        },
+        {
+          "name": "Archivo Corregido",
+          "value": 84,
+          "percentage": 2.6,
+          "color": "#ec4899"
+        },
+        {
+          "name": "Listo para Sorteo",
+          "value": 59,
+          "percentage": 1.8,
+          "color": "#8b5cf6"
+        },
+        {
+          "name": "Otros Estados",
+          "value": 72,
+          "percentage": 2.2,
+          "color": "#6b7280"
+        }
+      ]
+    },
+    "tiempoSustentacion": {
+      "titulo": "Evolución del Tiempo Promedio de Sustentación",
+      "tipo": "line-chart",
+      "datos": [
+        {
+          "year": "2016",
+          "tiempoAnos": 1.5
+        },
+        {
+          "year": "2017",
+          "tiempoAnos": 1.4
+        },
+        {
+          "year": "2018",
+          "tiempoAnos": 1.8
+        },
+        {
+          "year": "2019",
+          "tiempoAnos": 2.1
+        },
+        {
+          "year": "2020",
+          "tiempoAnos": 2.3,
+          "highlight": "Pico COVID-19"
+        },
+        {
+          "year": "2021",
+          "tiempoAnos": 2.0
+        },
+        {
+          "year": "2022",
+          "tiempoAnos": 1.8
+        },
+        {
+          "year": "2023",
+          "tiempoAnos": 1.2
+        },
+        {
+          "year": "2024",
+          "tiempoAnos": 0.7,
+          "highlight": "Récord de eficiencia"
+        },
+        {
+          "year": "2025",
+          "tiempoAnos": 0.1
+        }
+      ],
+      "color": "#c084fc",
+      "yAxisLabel": "Años"
+    },
+    "top10Tablas": {
+      "titulo": "Top 10 Tablas con Más Registros",
+      "tipo": "horizontal-bar-chart",
+      "datos": [
+        {
+          "tabla": "loglogins",
+          "registros": 3047807,
+          "database": "pilar3",
+          "categoria": "Auditoría"
+        },
+        {
+          "tabla": "logcorreos",
+          "registros": 456171,
+          "database": "pilar3",
+          "categoria": "Auditoría"
+        },
+        {
+          "tabla": "logtramites",
+          "registros": 371767,
+          "database": "pilar3",
+          "categoria": "Auditoría"
+        },
+        {
+          "tabla": "tblcorrects",
+          "registros": 366662,
+          "database": "pilar3",
+          "categoria": "Gestión"
+        },
+        {
+          "tabla": "logcordinads",
+          "registros": 229495,
+          "database": "pilar3",
+          "categoria": "Auditoría"
+        },
+        {
+          "tabla": "testramsdet",
+          "registros": 91441,
+          "database": "pilar3",
+          "categoria": "Gestión"
+        },
+        {
+          "tabla": "testramdoc",
+          "registros": 70394,
+          "database": "pilar3",
+          "categoria": "Gestión"
+        },
+        {
+          "tabla": "tesjucambios",
+          "registros": 63892,
+          "database": "pilar3",
+          "categoria": "Gestión"
+        },
+        {
+          "tabla": "tblmemos",
+          "registros": 36096,
+          "database": "pilar3",
+          "categoria": "Documentos"
+        },
+        {
+          "tabla": "testramites",
+          "registros": 34129,
+          "database": "pilar3",
+          "categoria": "Principal"
+        }
+      ]
+    },
+    "comparacionBases": {
+      "titulo": "Comparación de Bases de Datos",
+      "tipo": "grouped-bar-chart",
+      "datos": [
+        {
+          "metrica": "Tablas Totales",
+          "vriunap_absmain": 45,
+          "vriunap_pilar3": 46
+        },
+        {
+          "metrica": "Tablas Base",
+          "vriunap_absmain": 37,
+          "vriunap_pilar3": 35
+        },
+        {
+          "metrica": "Vistas",
+          "vriunap_absmain": 8,
+          "vriunap_pilar3": 11
+        },
+        {
+          "metrica": "Total Registros (miles)",
+          "vriunap_absmain": 37,
+          "vriunap_pilar3": 4872
+        }
+      ]
+    },
+    "calidadDatos": {
+      "titulo": "Calidad de Datos por Entidad",
+      "tipo": "stacked-bar-chart-100",
+      "datos": [
+        {
+          "entidad": "Docentes",
+          "sinDuplicados": 100,
+          "duplicados": 0,
+          "total": 1704
+        },
+        {
+          "entidad": "Trámites",
+          "sinDuplicados": 99.98,
+          "duplicados": 0.02,
+          "total": 34129
+        },
+        {
+          "entidad": "Sustentaciones",
+          "sinDuplicados": 100,
+          "duplicados": 0,
+          "total": 9581
+        },
+        {
+          "entidad": "Tesistas",
+          "sinDuplicados": 98.06,
+          "duplicados": 1.94,
+          "total": 26794
+        }
+      ]
+    },
+    "evolucionTipo1": {
+      "titulo": "Evolución de Tipo 1 (Etapa Proyectos) por Estado",
+      "tipo": "stacked-area-chart",
+      "datos": [
+        {
+          "year": "2023",
+          "Estado 6 (Aprobado)": 218,
+          "Estado 4 (Revisión)": 0,
+          "Otros Estados": 0
+        },
+        {
+          "year": "2024",
+          "Estado 6 (Aprobado)": 1305,
+          "Estado 4 (Revisión)": 135,
+          "Otros Estados": 3
+        },
+        {
+          "year": "2025",
+          "Estado 6 (Aprobado)": 865,
+          "Estado 4 (Revisión)": 463,
+          "Otros Estados": 212
+        }
+      ]
+    },
+    "distribucionTramitesActivos": {
+      "titulo": "Distribución de Trámites Activos 2025",
+      "tipo": "donut-chart",
+      "datos": [
+        {
+          "name": "Tipo 1 - Proyectos",
+          "value": 1540,
+          "percentage": 94.7,
+          "color": "#ec4899",
+          "descripcion": "Etapa de Proyectos"
+        },
+        {
+          "name": "Tipo 2 - Borradores",
+          "value": 71,
+          "percentage": 4.4,
+          "color": "#f59e0b",
+          "descripcion": "Etapa de Borradores"
+        },
+        {
+          "name": "Tipo 3 - Sustentación",
+          "value": 14,
+          "percentage": 0.9,
+          "color": "#ef4444",
+          "descripcion": "Etapa de Sustentación"
+        }
+      ]
+    },
+    "patronSustentacion": {
+      "titulo": "Patrón de Tiempo: Registro vs Sustentación",
+      "tipo": "grouped-bar-chart",
+      "descripcion": "Distribución del tiempo entre registro y sustentación",
+      "datos": [
+        {
+          "categoria": "Mismo Año",
+          "porcentaje": 5,
+          "descripcion": "3-7% sustentan el mismo año"
+        },
+        {
+          "categoria": "1 Año Después",
+          "porcentaje": 45,
+          "descripcion": "30-60% al año siguiente"
+        },
+        {
+          "categoria": "2 Años Después",
+          "porcentaje": 30,
+          "descripcion": "20-40% a los 2 años"
+        },
+        {
+          "categoria": "3+ Años Después",
+          "porcentaje": 15,
+          "descripcion": "10-20% a los 3+ años"
+        },
+        {
+          "categoria": "En Proceso",
+          "porcentaje": 5,
+          "descripcion": "Aún no completadas"
+        }
+      ]
+    }
+  },
+  "tablasComparativas": {
+    "comparacionSistemas": {
+      "titulo": "Comparación de Sistemas de Tesis",
+      "columnas": ["Métrica", "Tipo 3 (Sustentación)", "Tipo 1 (Proyectos)", "Tipo 2 (Borradores)"],
+      "filas": [
+        {
+          "metrica": "Periodo Activo",
+          "tipo3": "2016-2025 (descontinuado)",
+          "tipo1": "2023-2025 (activo)",
+          "tipo2": "2022-2025 (en revisión)"
+        },
+        {
+          "metrica": "Total Registradas",
+          "tipo3": "9,837",
+          "tipo1": "3,201",
+          "tipo2": "1,371"
+        },
+        {
+          "metrica": "Tasa de Completitud",
+          "tipo3": "94.95%",
+          "tipo1": "74.6% aprobadas",
+          "tipo2": "97.9% en borrador"
+        },
+        {
+          "metrica": "Estado Actual",
+          "tipo3": "Descontinuado",
+          "tipo1": "Sistema Principal (94.7% en 2025)",
+          "tipo2": "Posible descontinuación (-92% en 2025)"
+        },
+        {
+          "metrica": "Casos Pendientes",
+          "tipo3": "290 en proceso (2018)",
+          "tipo1": "598 en revisión",
+          "tipo2": "637 habilitando borrador"
+        }
+      ]
+    },
+    "evolucionAnual": {
+      "titulo": "Resumen Anual del Sistema VRI",
+      "columnas": ["Año", "Total Trámites", "Sustentaciones", "Tipo Dominante", "Evento Destacado"],
+      "filas": [
+        {
+          "ano": "2016",
+          "tramites": "1,128",
+          "sustentaciones": "12",
+          "tipoDominante": "Tipo 3 (100%)",
+          "evento": "Inicio del sistema"
+        },
+        {
+          "ano": "2017",
+          "tramites": "3,108",
+          "sustentaciones": "587",
+          "tipoDominante": "Tipo 3 (100%)",
+          "evento": "Primer año completo"
+        },
+        {
+          "ano": "2018",
+          "tramites": "3,098",
+          "sustentaciones": "1,096",
+          "tipoDominante": "Tipo 3 (100%)",
+          "evento": "Más tesis Tipo 3 registradas (1,548)"
+        },
+        {
+          "ano": "2019",
+          "tramites": "3,914",
+          "sustentaciones": "987",
+          "tipoDominante": "Tipo 3 (100%)",
+          "evento": "Año con más trámites totales"
+        },
+        {
+          "ano": "2020",
+          "tramites": "1,369",
+          "sustentaciones": "684",
+          "tipoDominante": "Tipo 3 (100%)",
+          "evento": "Impacto COVID-19 (-30.7% sustentaciones)"
+        },
+        {
+          "ano": "2021",
+          "tramites": "2,732",
+          "sustentaciones": "699",
+          "tipoDominante": "Tipo 3 (100%)",
+          "evento": "Recuperación post-pandemia"
+        },
+        {
+          "ano": "2022",
+          "tramites": "4,568",
+          "sustentaciones": "1,015",
+          "tipoDominante": "Tipo 3 (99.3%)",
+          "evento": "Inicio Tipo 2 (9 registros)"
+        },
+        {
+          "ano": "2023",
+          "tramites": "4,608",
+          "sustentaciones": "1,072",
+          "tipoDominante": "Tipo 3 (66.4%)",
+          "evento": "Inicio Tipo 1 (218 registros)"
+        },
+        {
+          "ano": "2024",
+          "tramites": "6,497",
+          "sustentaciones": "2,162",
+          "tipoDominante": "Tipo 1 (45.4%)",
+          "evento": "Récord histórico sustentaciones + transición"
+        },
+        {
+          "ano": "2025*",
+          "tramites": "3,107",
+          "sustentaciones": "1,003",
+          "tipoDominante": "Tipo 1 (94.7%)",
+          "evento": "Consolidación nuevo sistema"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "version": "2.0.0",
+    "generado": "14 de Octubre, 2025",
+    "fuente": "Plataforma PILAR - Universidad Nacional del Altiplano (UNAP)",
+    "proposito": "Datos pre-procesados para visualizaciones React del Dashboard PILAR",
+    "totalGraficos": 15,
+    "totalTablas": 2,
+    "verificacionMySQL": true,
+    "baseDatos": ["vriunap_absmain", "vriunap_pilar3"]
+  }
+}

@@ -1,0 +1,545 @@
+{
+  "glosario": {
+    "titulo": "Glosario de Términos - Sistema VRI UNAP",
+    "descripcion": "Definiciones y explicaciones de términos técnicos utilizados en el sistema",
+    "terminos": [
+      {
+        "termino": "Tipo 3 - Etapa de Sustentaci�n",
+        "definicion": "Sistema de sustentaci�n de gestión de tesis de grado implementado desde 2016. Proceso completo desde registro hasta sustentación.",
+        "estado": "Descontinuado",
+        "periodo": "2016-2025",
+        "caracteristicas": [
+          "Última tesis registrada: Mayo 2025",
+          "Total procesadas: 9,837 tesis",
+          "Tasa de completitud: 94.95%",
+          "290 tesis de 2018 aún en proceso"
+        ],
+        "categoria": "Sistema de Tesis"
+      },
+      {
+        "termino": "Tipo 1 - Etapa de Proyectos",
+        "definicion": "Sistema de proyectos implementado desde 2023 para gestión de proyectos de tesis. Enfocado en la aprobación de proyectos antes de la ejecución.",
+        "estado": "Activo - Sistema Principal",
+        "periodo": "2023-2025",
+        "caracteristicas": [
+          "Adopción en 2025: 94.7%",
+          "Total registradas: 3,201",
+          "Tasa de aprobación: 74.6%",
+          "Crecimiento 2023-2024: +561.9%"
+        ],
+        "categoria": "Sistema de Tesis"
+      },
+      {
+        "termino": "Tipo 2 - Etapa de Borradores",
+        "definicion": "Sistema implementado desde 2022 para gestión de borradores de tesis. Etapa de revisión de borrador antes de sustentación.",
+        "estado": "En Revisión - Posible Descontinuación",
+        "periodo": "2022-2025",
+        "caracteristicas": [
+          "Total registradas: 1,371",
+          "97.9% en etapa de borrador",
+          "Caída en 2025: -92%",
+          "Solo 71 registros en 2025"
+        ],
+        "categoria": "Sistema de Tesis"
+      },
+      {
+        "termino": "Tipo 0 - En Proceso",
+        "definicion": "Trámites que están en proceso inicial, antes de ser clasificados en un sistema específico.",
+        "estado": "Activo",
+        "total": 15816,
+        "categoria": "Clasificación de Trámites"
+      },
+      {
+        "termino": "Tipo -2 - Otros Trámites",
+        "definicion": "Trámites administrativos diversos que no corresponden a los sistemas principales de tesis.",
+        "estado": "Activo",
+        "total": 2918,
+        "categoria": "Clasificación de Trámites"
+      },
+      {
+        "termino": "Estado 14 - Sustentación Completada",
+        "definicion": "Estado final del sistema Tipo 3 que indica que la tesis ha sido sustentada exitosamente.",
+        "aplicaA": "Tipo 3",
+        "total": 9340,
+        "porcentaje": 94.95,
+        "categoria": "Estados Tipo 3"
+      },
+      {
+        "termino": "Estado 0 - En Proceso",
+        "definicion": "Tesis que están en proceso de desarrollo. Único estado con casos pendientes (290 tesis de 2018).",
+        "aplicaA": "Tipo 3",
+        "total": 290,
+        "alerta": "Todas las 290 tesis son del año 2018",
+        "categoria": "Estados Tipo 3"
+      },
+      {
+        "termino": "Estado 6 - Proyecto Aprobado",
+        "definicion": "Proyecto de tesis aprobado y listo para ejecución.",
+        "aplicaA": "Tipo 1 y Tipo 3",
+        "tipo1Total": 2388,
+        "tipo1Porcentaje": 74.6,
+        "categoria": "Estados Aprobación"
+      },
+      {
+        "termino": "Estado 4 - En Revisión de Jurados",
+        "definicion": "Proyecto está siendo revisado por los jurados asignados.",
+        "aplicaA": "Tipo 1 y Tipo 3",
+        "tipo1Total": 598,
+        "tipo1Porcentaje": 18.7,
+        "categoria": "Estados Aprobación"
+      },
+      {
+        "termino": "Estado 12 - Borrador en Revisión",
+        "definicion": "Borrador de tesis está siendo revisado por jurados.",
+        "aplicaA": "Tipo 2",
+        "total": 705,
+        "porcentaje": 51.4,
+        "categoria": "Estados Tipo 2"
+      },
+      {
+        "termino": "Estado 10 - Habilitar Borrador",
+        "definicion": "Etapa de habilitación para subir el borrador de tesis.",
+        "aplicaA": "Tipo 2",
+        "total": 637,
+        "porcentaje": 46.5,
+        "categoria": "Estados Tipo 2"
+      },
+      {
+        "termino": "Registro vs Sustentación",
+        "definicion": "Diferencia crítica: el año de registro (FechRegProy) indica cuándo la tesis INGRESÓ al sistema, mientras que el año de sustentación indica cuándo se COMPLETÓ el proceso. Típicamente hay 1-3 años de diferencia.",
+        "patronTipico": "45% sustentan 1 año después, 30% a los 2 años, 15% a los 3 años",
+        "categoria": "Conceptos Clave"
+      },
+      {
+        "termino": "Backlog",
+        "definicion": "Acumulación de tesis pendientes de sustentación. En 2024 se realizó un esfuerzo masivo que resultó en 2,157 sustentaciones (doble que 2023).",
+        "categoria": "Conceptos Clave"
+      },
+      {
+        "termino": "Tesista",
+        "definicion": "Estudiante que realiza una tesis de grado. El sistema tiene 26,275 tesistas únicos (519 duplicados detectados).",
+        "categoria": "Roles"
+      },
+      {
+        "termino": "Asesor",
+        "definicion": "Docente que dirige y asesora una tesis. Hay 96 docentes asesores registrados.",
+        "categoria": "Roles"
+      },
+      {
+        "termino": "Jurado",
+        "definicion": "Comité de docentes que revisan y evalúan proyectos y tesis. Se registraron 63,892 cambios de jurado.",
+        "categoria": "Roles"
+      },
+      {
+        "termino": "vriunap_absmain",
+        "definicion": "Base de datos de gestión de docentes y currículos vitae (CVs). Contiene 45 tablas con 37,149 registros.",
+        "categoria": "Bases de Datos"
+      },
+      {
+        "termino": "vriunap_pilar3",
+        "definicion": "Base de datos principal de gestión de tesis, trámites y sustentaciones. Contiene 46 tablas con 4,872,107 registros.",
+        "categoria": "Bases de Datos"
+      }
+    ]
+  },
+  "estadosDetallados": {
+    "tipo3": {
+      "nombre": "Estados del Sistema Tipo 3 (Sustentaci�n)",
+      "descripcion": "Flujo de estados para tesis tradicionales",
+      "flujo": [
+        {
+          "estado": 0,
+          "nombre": "En Proceso",
+          "descripcion": "Tesis iniciada, en desarrollo",
+          "siguiente": [1, 14]
+        },
+        {
+          "estado": 1,
+          "nombre": "Carga Proyecto",
+          "descripcion": "Carga inicial del proyecto de tesis",
+          "siguiente": [2]
+        },
+        {
+          "estado": 2,
+          "nombre": "Director Revisa",
+          "descripcion": "Director de tesis está revisando el proyecto",
+          "siguiente": [3]
+        },
+        {
+          "estado": 3,
+          "nombre": "Listo para Sorteo",
+          "descripcion": "Proyecto listo para sorteo de jurados",
+          "siguiente": [4]
+        },
+        {
+          "estado": 4,
+          "nombre": "En Revisión Jurados",
+          "descripcion": "Jurados están revisando el proyecto",
+          "siguiente": [5, 6]
+        },
+        {
+          "estado": 5,
+          "nombre": "Archivo Corregido",
+          "descripcion": "Archivo corregido después de observaciones",
+          "siguiente": [4, 6]
+        },
+        {
+          "estado": 6,
+          "nombre": "Proyecto Aprobado",
+          "descripcion": "Proyecto aprobado, listo para ejecución",
+          "siguiente": [10]
+        },
+        {
+          "estado": 10,
+          "nombre": "Habilitar Borrador",
+          "descripcion": "Habilitación de etapa de borrador",
+          "siguiente": [11, 12]
+        },
+        {
+          "estado": 11,
+          "nombre": "Borrador Cargado",
+          "descripcion": "Borrador de tesis cargado",
+          "siguiente": [12]
+        },
+        {
+          "estado": 12,
+          "nombre": "Borrador en Revisión",
+          "descripcion": "Borrador siendo revisado por jurados",
+          "siguiente": [13]
+        },
+        {
+          "estado": 13,
+          "nombre": "Reunión Dictamen",
+          "descripcion": "Reunión de dictamen del borrador",
+          "siguiente": [14]
+        },
+        {
+          "estado": 14,
+          "nombre": "Sustentación Completada",
+          "descripcion": "Tesis sustentada exitosamente",
+          "siguiente": null,
+          "estadoFinal": true
+        }
+      ]
+    },
+    "tipo1": {
+      "nombre": "Estados del Sistema Tipo 1 (Proyectos)",
+      "descripcion": "Flujo de estados para el nuevo sistema de proyectos",
+      "flujo": [
+        {
+          "estado": 1,
+          "nombre": "Carga Proyecto",
+          "descripcion": "Carga inicial del proyecto",
+          "siguiente": [2]
+        },
+        {
+          "estado": 2,
+          "nombre": "Director Revisa",
+          "descripcion": "Director revisa el proyecto",
+          "siguiente": [3]
+        },
+        {
+          "estado": 3,
+          "nombre": "Listo para Sorteo",
+          "descripcion": "Listo para sorteo de jurados",
+          "siguiente": [4]
+        },
+        {
+          "estado": 4,
+          "nombre": "En Revisión Jurados",
+          "descripcion": "Jurados revisando el proyecto",
+          "siguiente": [5, 6]
+        },
+        {
+          "estado": 5,
+          "nombre": "Archivo Corregido",
+          "descripcion": "Correcciones implementadas",
+          "siguiente": [6]
+        },
+        {
+          "estado": 6,
+          "nombre": "Proyecto Aprobado",
+          "descripcion": "Proyecto aprobado para ejecución",
+          "siguiente": null,
+          "estadoFinal": true
+        }
+      ]
+    },
+    "tipo2": {
+      "nombre": "Estados del Sistema Tipo 2 (Borradores)",
+      "descripcion": "Flujo de estados para sistema de borradores",
+      "flujo": [
+        {
+          "estado": 10,
+          "nombre": "Habilitar Borrador",
+          "descripcion": "Habilitación para etapa borrador",
+          "siguiente": [11]
+        },
+        {
+          "estado": 11,
+          "nombre": "Borrador Cargado",
+          "descripcion": "Borrador cargado en sistema",
+          "siguiente": [12]
+        },
+        {
+          "estado": 12,
+          "nombre": "Borrador en Revisión",
+          "descripcion": "Borrador en revisión por jurados",
+          "siguiente": [13]
+        },
+        {
+          "estado": 13,
+          "nombre": "Reunión Dictamen",
+          "descripcion": "Reunión de dictamen",
+          "siguiente": null,
+          "estadoFinal": true
+        }
+      ]
+    }
+  },
+  "periodosHistoricos": {
+    "descripcion": "Principales periodos y eventos en la historia del sistema VRI",
+    "periodos": [
+      {
+        "nombre": "Arranque del Sistema",
+        "inicio": "2016-04-21",
+        "fin": "2017-12-31",
+        "caracteristicas": [
+          "Implementación inicial del sistema Tipo 3",
+          "Solo 12 sustentaciones en 2016",
+          "587 sustentaciones en 2017",
+          "Sistema exclusivo Tipo 3"
+        ],
+        "eventos": [
+          "Inicio operaciones: 21 Abril 2016",
+          "Primera sustentación: 2016"
+        ]
+      },
+      {
+        "nombre": "Estabilización y Crecimiento",
+        "inicio": "2018-01-01",
+        "fin": "2019-12-31",
+        "caracteristicas": [
+          "2018: Año récord en registro (1,548 tesis Tipo 3)",
+          "Primera vez supera 1,000 sustentaciones anuales",
+          "2018: Único año con tesis en estado 'En Proceso' (290)",
+          "Promedio 1,042 sustentaciones/año"
+        ],
+        "eventos": [
+          "2018: Más tesis Tipo 3 registradas (1,548)",
+          "2018: Primera vez +1,000 sustentaciones (1,096)"
+        ]
+      },
+      {
+        "nombre": "Impacto COVID-19",
+        "inicio": "2020-01-01",
+        "fin": "2021-12-31",
+        "caracteristicas": [
+          "Caída drástica en trámites (-65% en 2020)",
+          "Sustentaciones cayeron 30.7%",
+          "Tiempo promedio aumentó a 2.3 años",
+          "Recuperación gradual en 2021"
+        ],
+        "eventos": [
+          "2020: Año con menos trámites (1,369)",
+          "Tiempo de sustentación más alto: 2.3 años"
+        ],
+        "alerta": "Impacto significativo de pandemia en operaciones"
+      },
+      {
+        "nombre": "Recuperación y Transición",
+        "inicio": "2022-01-01",
+        "fin": "2023-12-31",
+        "caracteristicas": [
+          "2022: Inicio experimental de Tipo 2 (9 registros)",
+          "2023: Lanzamiento de Tipo 1 (218 registros)",
+          "Retorno a niveles pre-pandemia",
+          "Inicio de sistema mixto"
+        ],
+        "eventos": [
+          "2022: Primera tesis Tipo 2",
+          "2023: Lanzamiento oficial Tipo 1",
+          "2023: Sistema mixto con 3 tipos activos"
+        ]
+      },
+      {
+        "nombre": "Era del Nuevo Sistema",
+        "inicio": "2024-01-01",
+        "fin": "2025-10-13",
+        "caracteristicas": [
+          "2024: Año récord en sustentaciones (2,157)",
+          "2024: Esfuerzo masivo reducción de backlog",
+          "2025: Tipo 1 domina con 94.7%",
+          "Tipo 3 descontinuado (solo 14 registros en 2025)",
+          "Tiempo de sustentación reducido a 0.7 años"
+        ],
+        "eventos": [
+          "2024: Récord histórico de sustentaciones (2,157)",
+          "2024: 33% sustentan el mismo año (récord)",
+          "2025: Tipo 1 alcanza 94.7% de adopción",
+          "Mayo 2025: Última tesis Tipo 3 registrada"
+        ],
+        "logros": [
+          "Reducción 56% en tiempo de sustentación",
+          "Transición exitosa al nuevo sistema",
+          "Eliminación de backlog significativo"
+        ]
+      }
+    ]
+  },
+  "metricas": {
+    "descripcion": "Definiciones de métricas clave utilizadas en el dashboard",
+    "items": [
+      {
+        "metrica": "Tasa de Completitud",
+        "formula": "(Tesis Completadas / Total Tesis Registradas) × 100",
+        "ejemplo": "Tipo 3: (9,340 / 9,837) × 100 = 94.95%",
+        "interpretacion": "Porcentaje de tesis que llegaron a completarse exitosamente"
+      },
+      {
+        "metrica": "Tasa de Sustentación",
+        "formula": "(Sustentaciones Exitosas / Tesis en Estado Final) × 100",
+        "ejemplo": "(9,310 / 9,340) × 100 = 99.68%",
+        "interpretacion": "Porcentaje de tesis completadas que se sustentaron exitosamente"
+      },
+      {
+        "metrica": "Tiempo Promedio de Sustentación",
+        "formula": "Promedio(Año Sustentación - Año Registro)",
+        "unidad": "Años",
+        "interpretacion": "Tiempo promedio entre registro de tesis y sustentación"
+      },
+      {
+        "metrica": "Tasa de Aprobación (Tipo 1)",
+        "formula": "(Proyectos en Estado 6 / Total Proyectos) × 100",
+        "ejemplo": "(2,388 / 3,201) × 100 = 74.6%",
+        "interpretacion": "Porcentaje de proyectos que fueron aprobados"
+      },
+      {
+        "metrica": "Tasa de Duplicación",
+        "formula": "(Registros Duplicados / Total Registros) × 100",
+        "ejemplo": "Tesistas: (519 / 26,794) × 100 = 1.94%",
+        "interpretacion": "Porcentaje de duplicación de datos en el sistema"
+      },
+      {
+        "metrica": "Crecimiento Anual",
+        "formula": "((Valor Año N - Valor Año N-1) / Valor Año N-1) × 100",
+        "ejemplo": "Tipo 1 (2023-2024): ((1,443 - 218) / 218) × 100 = 561.9%",
+        "interpretacion": "Porcentaje de crecimiento respecto al año anterior"
+      }
+    ]
+  },
+  "colorCoding": {
+    "descripcion": "Códigos de colores utilizados en el dashboard para consistencia visual",
+    "sistemas": {
+      "tipo3": {
+        "color": "#ef4444",
+        "nombre": "Rojo",
+        "significado": "Sistema de sustentaci�n descontinuado"
+      },
+      "tipo1": {
+        "color": "#ec4899",
+        "nombre": "Azul",
+        "significado": "Sistema de proyectos activo"
+      },
+      "tipo2": {
+        "color": "#f59e0b",
+        "nombre": "Ámbar",
+        "significado": "Sistema de borradores en revisión"
+      }
+    },
+    "estados": {
+      "exito": {
+        "color": "#e879f9",
+        "nombre": "Verde",
+        "uso": "Estados completados, datos sin duplicados"
+      },
+      "advertencia": {
+        "color": "#f59e0b",
+        "nombre": "Ámbar",
+        "uso": "Estados en revisión, alertas leves"
+      },
+      "error": {
+        "color": "#ef4444",
+        "nombre": "Rojo",
+        "uso": "Problemas, descontinuaciones"
+      },
+      "informacion": {
+        "color": "#ec4899",
+        "nombre": "Azul",
+        "uso": "Información general, datos neutrales"
+      },
+      "proceso": {
+        "color": "#8b5cf6",
+        "nombre": "Violeta",
+        "uso": "En proceso, en progreso"
+      }
+    },
+    "categorias": {
+      "auditoria": "#a855f7",
+      "gestion": "#e879f9",
+      "documentos": "#8b5cf6",
+      "principal": "#ec4899",
+      "backups": "#6b7280"
+    }
+  },
+  "fuentesDatos": {
+    "descripcion": "Fuentes de datos utilizadas en el análisis",
+    "baseDatos": [
+      {
+        "nombre": "vriunap_absmain",
+        "servidor": "Producción",
+        "tipo": "MySQL",
+        "proposito": "Gestión de docentes y CVs",
+        "tablaPrincipal": "tbldocentes"
+      },
+      {
+        "nombre": "vriunap_pilar3",
+        "servidor": "Producción",
+        "tipo": "MySQL",
+        "proposito": "Gestión de tesis y trámites",
+        "tablasPrincipales": ["testramites", "tbltesistas", "tessustens"]
+      }
+    ],
+    "herramientas": [
+      "Claude Code",
+      "MCP MySQL Server"
+    ],
+    "fechaAnalisis": "2025-10-20",
+    "periodoCobertura": "2016-04-21 a 2025-10-13"
+  },
+  "notasImportantes": [
+    {
+      "titulo": "Datos Parciales 2025",
+      "descripcion": "Los datos de 2025 son parciales (hasta octubre). Las proyecciones anuales se estiman basándose en tendencias históricas.",
+      "impacto": "Gráficos y métricas de 2025"
+    },
+    {
+      "titulo": "Diferencia Registro vs Sustentación",
+      "descripcion": "Es crítico entender que el año de registro NO es el año de sustentación. Típicamente hay 1-3 años de diferencia.",
+      "impacto": "Análisis de tendencias temporales"
+    },
+    {
+      "titulo": "290 Tesis de 2018 en Proceso",
+      "descripcion": "2018 es el único año con tesis en estado 'En Proceso'. Requiere seguimiento especial.",
+      "impacto": "Completitud del sistema Tipo 3"
+    },
+    {
+      "titulo": "Duplicados en Tesistas",
+      "descripcion": "Se detectaron 519 tesistas duplicados (1.94%). Probable registro múltiple de la misma persona en diferentes procesos.",
+      "impacto": "Calidad de datos de tesistas"
+    },
+    {
+      "titulo": "Posible Descontinuación Tipo 2",
+      "descripcion": "El sistema Tipo 2 cayó 92% en 2025. Posible descontinuación o redefinición del sistema.",
+      "impacto": "Proyecciones futuras"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "generado": "2025-10-20",
+    "proposito": "Glosario y metadata para interpretación de datos del dashboard VRI",
+    "totalTerminos": 18,
+    "totalEstados": 28,
+    "totalPeriodos": 5
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "reporteOficial": {
+    "titulo": "REPORTE EJECUTIVO - PLATAFORMA PILAR",
+    "nombreCompleto": "Plataforma de Investigación Universitaria Integrada a la Labor Académica con Responsabilidad",
+    "universidad": "Universidad Nacional del Altiplano - UNAP",
+    "vicerrectorado": "Vicerrectorado de Investigación",
+    "periodo": "2016-2025",
+    "fechaReporte": "Octubre 2025",
+    "ultimaActualizacion": "14 de Octubre, 2025",
+    "añosServicio": 10,
+    "inicioOperaciones": "20 de Abril, 2016"
+  },
+  "logrosHistoricos": {
+    "totalGraduados": 10943,
+    "tramitesGestionados": 34129,
+    "tesisSustentadas": 9574,
+    "tesistasRegistrados": 26794,
+    "tesistasUnicos": 26274,
+    "docentesParticipantes": 1498,
+    "docentesTotales": 1704,
+    "carrerasActivas": 35,
+    "facultades": 19,
+    "promedioAnualGraduados": 1065,
+    "tiempoPromedio2024": 0.9,
+    "tiempoPromedio2024Dias": 313
+  },
+  "produccionHistoricaAnual": [
+    {
+      "año": 2016,
+      "tramitesIniciados": 1581,
+      "tesisSustentadas": 892,
+      "tesistasInvolucrados": 1782,
+      "carrerasActivas": 35,
+      "tasaFinalizacion": 56.42,
+      "tendencia": "Inicio",
+      "crecimientoTramites": null,
+      "crecimientoSustentaciones": null
+    },
+    {
+      "año": 2017,
+      "tramitesIniciados": 2673,
+      "tesisSustentadas": 1209,
+      "tesistasInvolucrados": 2237,
+      "carrerasActivas": 35,
+      "tasaFinalizacion": 45.23,
+      "tendencia": "+69%",
+      "crecimientoTramites": 69.07,
+      "crecimientoSustentaciones": 317
+    },
+    {
+      "año": 2018,
+      "tramitesIniciados": 3101,
+      "tesisSustentadas": 1091,
+      "tesistasInvolucrados": 2412,
+      "carrerasActivas": 35,
+      "tasaFinalizacion": 35.18,
+      "tendencia": "+16%",
+      "crecimientoTramites": 16.01,
+      "crecimientoSustentaciones": -118
+    },
+    {
+      "año": 2019,
+      "tramitesIniciados": 3933,
+      "tesisSustentadas": 1212,
+      "tesistasInvolucrados": 2984,
+      "carrerasActivas": 35,
+      "tasaFinalizacion": 30.82,
+      "tendencia": "+27%",
+      "crecimientoTramites": 26.83,
+      "crecimientoSustentaciones": 121
+    },
+    {
+      "año": 2020,
+      "tramitesIniciados": 2084,
+      "tesisSustentadas": 679,
+      "tesistasInvolucrados": 1631,
+      "carrerasActivas": 35,
+      "tasaFinalizacion": 32.58,
+      "tendencia": "-47% (COVID)",
+      "crecimientoTramites": -47.01,
+      "crecimientoSustentaciones": -533
+    },
+    {
+      "año": 2021,
+      "tramitesIniciados": 2685,
+      "tesisSustentadas": 972,
+      "tesistasInvolucrados": 2100,
+      "carrerasActivas": 35,
+      "tasaFinalizacion": 36.20,
+      "tendencia": "+29%",
+      "crecimientoTramites": 28.84,
+      "crecimientoSustentaciones": 293
+    },
+    {
+      "año": 2022,
+      "tramitesIniciados": 4197,
+      "tesisSustentadas": 1146,
+      "tesistasInvolucrados": 2651,
+      "carrerasActivas": 35,
+      "tasaFinalizacion": 27.31,
+      "tendencia": "+56%",
+      "crecimientoTramites": 56.31,
+      "crecimientoSustentaciones": 174
+    },
+    {
+      "año": 2023,
+      "tramitesIniciados": 5411,
+      "tesisSustentadas": 1365,
+      "tesistasInvolucrados": 3982,
+      "carrerasActivas": 35,
+      "tasaFinalizacion": 25.23,
+      "tendencia": "+29%",
+      "crecimientoTramites": 28.93,
+      "crecimientoSustentaciones": 219
+    },
+    {
+      "año": 2024,
+      "tramitesIniciados": 5357,
+      "tesisSustentadas": 767,
+      "tesistasInvolucrados": 3940,
+      "carrerasActivas": 35,
+      "tasaFinalizacion": 14.32,
+      "tendencia": "-1%",
+      "esAñoRecordGraduaciones": true,
+      "crecimientoTramites": -1.00,
+      "crecimientoSustentaciones": -598
+    },
+    {
+      "año": 2025,
+      "tramitesIniciados": 3107,
+      "tesisSustentadas": 14,
+      "tesistasInvolucrados": 2118,
+      "carrerasActivas": 35,
+      "tasaFinalizacion": 0.45,
+      "tendencia": "En curso",
+      "parcial": true,
+      "crecimientoTramites": null,
+      "crecimientoSustentaciones": null
+    }
+  ],
+  "sustentacionesRealesAnual": [
+    {
+      "año": 2017,
+      "tesisSustentadas": 810,
+      "graduandosTitulares": 810,
+      "graduandosSecundarios": 118,
+      "totalGraduados": 928,
+      "promedioMensual": 67.5
+    },
+    {
+      "año": 2018,
+      "tesisSustentadas": 1112,
+      "graduandosTitulares": 1112,
+      "graduandosSecundarios": 151,
+      "totalGraduados": 1263,
+      "promedioMensual": 92.7
+    },
+    {
+      "año": 2019,
+      "tesisSustentadas": 969,
+      "graduandosTitulares": 969,
+      "graduandosSecundarios": 114,
+      "totalGraduados": 1083,
+      "promedioMensual": 80.8
+    },
+    {
+      "año": 2020,
+      "tesisSustentadas": 677,
+      "graduandosTitulares": 677,
+      "graduandosSecundarios": 81,
+      "totalGraduados": 758,
+      "promedioMensual": 56.4
+    },
+    {
+      "año": 2021,
+      "tesisSustentadas": 701,
+      "graduandosTitulares": 701,
+      "graduandosSecundarios": 110,
+      "totalGraduados": 811,
+      "promedioMensual": 58.4
+    },
+    {
+      "año": 2022,
+      "tesisSustentadas": 1015,
+      "graduandosTitulares": 1015,
+      "graduandosSecundarios": 138,
+      "totalGraduados": 1153,
+      "promedioMensual": 84.6
+    },
+    {
+      "año": 2023,
+      "tesisSustentadas": 1072,
+      "graduandosTitulares": 1072,
+      "graduandosSecundarios": 176,
+      "totalGraduados": 1248,
+      "promedioMensual": 89.3
+    },
+    {
+      "año": 2024,
+      "tesisSustentadas": 2162,
+      "graduandosTitulares": 2162,
+      "graduandosSecundarios": 344,
+      "totalGraduados": 2506,
+      "promedioMensual": 180.2,
+      "esRecordHistorico": true,
+      "picoMaximo": {
+        "mes": "Diciembre",
+        "sustentaciones": 581
+      }
+    },
+    {
+      "año": 2025,
+      "tesisSustentadas": 1003,
+      "graduandosTitulares": 1003,
+      "graduandosSecundarios": 138,
+      "totalGraduados": 1141,
+      "parcial": true
+    }
+  ],
+  "tiempoGraduacion": [
+    {
+      "año": 2016,
+      "diasPromedio": 486,
+      "añosPromedio": 1.3,
+      "tiempoMinimo": 11,
+      "tiempoMaximo": 1477
+    },
+    {
+      "año": 2017,
+      "diasPromedio": 506,
+      "añosPromedio": 1.4,
+      "tiempoMaximo": 1888
+    },
+    {
+      "año": 2018,
+      "diasPromedio": 498,
+      "añosPromedio": 1.4,
+      "tiempoMaximo": 1533
+    },
+    {
+      "año": 2019,
+      "diasPromedio": 642,
+      "añosPromedio": 1.8,
+      "tiempoMinimo": 113,
+      "tiempoMaximo": 1409
+    },
+    {
+      "año": 2020,
+      "diasPromedio": 666,
+      "añosPromedio": 1.8,
+      "tiempoMinimo": 142,
+      "tiempoMaximo": 1252
+    },
+    {
+      "año": 2021,
+      "diasPromedio": 665,
+      "añosPromedio": 1.8,
+      "tiempoMinimo": 160,
+      "tiempoMaximo": 1168
+    },
+    {
+      "año": 2022,
+      "diasPromedio": 572,
+      "añosPromedio": 1.6,
+      "tiempoMaximo": 1151
+    },
+    {
+      "año": 2023,
+      "diasPromedio": 449,
+      "añosPromedio": 1.2,
+      "tiempoMaximo": 911
+    },
+    {
+      "año": 2024,
+      "diasPromedio": 313,
+      "añosPromedio": 0.9,
+      "tiempoMinimo": 89,
+      "tiempoMaximo": 559,
+      "mejoraDesde2019": "50%"
+    },
+    {
+      "año": 2025,
+      "diasPromedio": 175,
+      "añosPromedio": 0.5,
+      "tiempoMinimo": 121,
+      "tiempoMaximo": 226,
+      "parcial": true
+    }
+  ],
+  "top15Carreras": [
+    {
+      "ranking": 1,
+      "carrera": "Educación Secundaria",
+      "facultad": "Ciencias de la Educación",
+      "tramites": 2849,
+      "sustentadas": 761,
+      "tesistas": 1640,
+      "tasaExito": 26.71,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 2,
+      "carrera": "Ciencias Contables",
+      "facultad": "C. Contables y Admin.",
+      "tramites": 1477,
+      "sustentadas": 470,
+      "tesistas": 996,
+      "tasaExito": 31.82,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 3,
+      "carrera": "Enfermería",
+      "facultad": "Enfermería",
+      "tramites": 1120,
+      "sustentadas": 450,
+      "tesistas": 753,
+      "tasaExito": 40.18,
+      "destacado": "Alta tasa de éxito",
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 4,
+      "carrera": "Trabajo Social",
+      "facultad": "Trabajo Social",
+      "tramites": 1209,
+      "sustentadas": 450,
+      "tesistas": 786,
+      "tasaExito": 37.22,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 5,
+      "carrera": "Medicina Humana",
+      "facultad": "Medicina Humana",
+      "tramites": 1060,
+      "sustentadas": 407,
+      "tesistas": 504,
+      "tasaExito": 38.40,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 6,
+      "carrera": "Ingeniería Económica",
+      "facultad": "Ing. Económica",
+      "tramites": 1974,
+      "sustentadas": 396,
+      "tesistas": 803,
+      "tasaExito": 20.06,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 7,
+      "carrera": "Medicina Veterinaria",
+      "facultad": "Med. Veterinaria y Zoot.",
+      "tramites": 1409,
+      "sustentadas": 379,
+      "tesistas": 685,
+      "tasaExito": 26.90,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 8,
+      "carrera": "Derecho",
+      "facultad": "C. Jurídicas y Políticas",
+      "tramites": 1081,
+      "sustentadas": 330,
+      "tesistas": 634,
+      "tasaExito": 30.53,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 9,
+      "carrera": "Ingeniería Civil",
+      "facultad": "Ing. Civil y Arquitectura",
+      "tramites": 1539,
+      "sustentadas": 320,
+      "tesistas": 933,
+      "tasaExito": 20.79,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 10,
+      "carrera": "Educación Inicial",
+      "facultad": "Ciencias de la Educación",
+      "tramites": 980,
+      "sustentadas": 317,
+      "tesistas": 738,
+      "tasaExito": 32.35,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 11,
+      "carrera": "Nutrición Humana",
+      "facultad": "Ciencias de la Salud",
+      "tramites": 931,
+      "sustentadas": 313,
+      "tesistas": 543,
+      "tasaExito": 33.62,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 12,
+      "carrera": "Ingeniería de Minas",
+      "facultad": "Ingeniería de Minas",
+      "tramites": 981,
+      "sustentadas": 308,
+      "tesistas": 622,
+      "tasaExito": 31.40,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 13,
+      "carrera": "Odontología",
+      "facultad": "Ciencias de la Salud",
+      "tramites": 682,
+      "sustentadas": 301,
+      "tesistas": 448,
+      "tasaExito": 44.13,
+      "destacado": "Mejor tasa de éxito",
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 14,
+      "carrera": "Administración",
+      "facultad": "C. Admin. y Humanas",
+      "tramites": 1058,
+      "sustentadas": 298,
+      "tesistas": 597,
+      "tasaExito": 28.17,
+      "periodo": "2016-2025"
+    },
+    {
+      "ranking": 15,
+      "carrera": "Educación Primaria",
+      "facultad": "Ciencias de la Educación",
+      "tramites": 979,
+      "sustentadas": 289,
+      "tesistas": 620,
+      "tasaExito": 29.52,
+      "periodo": "2016-2025"
+    }
+  ],
+  "top20Docentes": [
+    {
+      "ranking": 1,
+      "docente": "HUAQUISTO CACERES, Samuel",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 327,
+      "renacyt": true,
+      "categoria": "Asociado TC",
+      "destacado": "Líder absoluto"
+    },
+    {
+      "ranking": 2,
+      "docente": "VELASQUEZ MEDINA, David",
+      "facultad": "Ingeniería de Minas",
+      "participaciones": 247,
+      "renacyt": false,
+      "categoria": "Asociado DE"
+    },
+    {
+      "ranking": 3,
+      "docente": "CUTIPA ARAPA, José Luis",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 239,
+      "renacyt": false,
+      "categoria": "Asociado TC"
+    },
+    {
+      "ranking": 4,
+      "docente": "GARCIA LOAYZA, Mariano Roberto",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 231,
+      "renacyt": false,
+      "categoria": "Asociado TC"
+    },
+    {
+      "ranking": 5,
+      "docente": "VITULAS QUILLE, Yasmani Teofilo",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 223,
+      "renacyt": false,
+      "categoria": "Auxiliar TC"
+    },
+    {
+      "ranking": 6,
+      "docente": "FERNANDEZ SILA, Guillermo Nestor",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 222,
+      "renacyt": false,
+      "categoria": "Asociado TC"
+    },
+    {
+      "ranking": 7,
+      "docente": "LAQUE CORDOVA, Gino Frank",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 219,
+      "renacyt": false,
+      "categoria": "Asociado TC"
+    },
+    {
+      "ranking": 8,
+      "docente": "ROJAS CHAHUARES, Felix",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 214,
+      "renacyt": false,
+      "categoria": "Asociado TC"
+    },
+    {
+      "ranking": 9,
+      "docente": "CASTILLO ARONI, Emilio",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 213,
+      "renacyt": false,
+      "categoria": "Asociado TC"
+    },
+    {
+      "ranking": 10,
+      "docente": "CHAYÑA RODRIGUEZ, Arturo Rafael",
+      "facultad": "Ingeniería de Minas",
+      "participaciones": 203,
+      "renacyt": false,
+      "categoria": "Auxiliar TC"
+    },
+    {
+      "ranking": 11,
+      "docente": "SUCARI LEÓN, Aníbal",
+      "facultad": "Ingeniería de Minas",
+      "participaciones": 200,
+      "renacyt": false,
+      "categoria": "Asociado TC"
+    },
+    {
+      "ranking": 12,
+      "docente": "DE LA RIVA TAPIA, Gleny Zoila",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 197,
+      "renacyt": false,
+      "categoria": "Contratado Aux TC"
+    },
+    {
+      "ranking": 13,
+      "docente": "MELLADO VARGAS, Zenon",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 193,
+      "renacyt": false,
+      "categoria": "Asociado TC"
+    },
+    {
+      "ranking": 14,
+      "docente": "DURANT BRODEN, Jorge Gabriel",
+      "facultad": "Ingeniería de Minas",
+      "participaciones": 191,
+      "renacyt": false,
+      "categoria": "Principal TC"
+    },
+    {
+      "ranking": 15,
+      "docente": "RAMOS CUTIPA, José Manuel",
+      "facultad": "Ing. Mec. Eléct. Electr. Sist.",
+      "participaciones": 188,
+      "renacyt": false,
+      "categoria": "Asociado TC"
+    },
+    {
+      "ranking": 16,
+      "docente": "TERAN DIANDERAS, Amilcar Giovanny",
+      "facultad": "Ingeniería de Minas",
+      "participaciones": 187,
+      "renacyt": false,
+      "categoria": "Auxiliar TC"
+    },
+    {
+      "ranking": 17,
+      "docente": "LUZA FLORES, Nicolas",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 181,
+      "renacyt": false,
+      "categoria": "Asociado TP"
+    },
+    {
+      "ranking": 18,
+      "docente": "HURTADO CHAVEZ, Edgar Vidal",
+      "facultad": "Ing. Civil y Arquitectura",
+      "participaciones": 181,
+      "renacyt": false,
+      "categoria": "Principal TC"
+    },
+    {
+      "ranking": 19,
+      "docente": "CALDERON MONTALICO, Alcides Hector",
+      "facultad": "Ingeniería Agrícola",
+      "participaciones": 181,
+      "renacyt": false,
+      "categoria": "Auxiliar TC"
+    },
+    {
+      "ranking": 20,
+      "docente": "TICONA ARAPA, Haydee Clady",
+      "facultad": "Ciencias de la Educación",
+      "participaciones": 179,
+      "renacyt": false,
+      "categoria": "Asociado TC"
+    }
+  ],
+  "estacionalidadMensual2024": [
+    {
+      "mes": "Enero",
+      "sustentaciones": 472,
+      "carrerasParticipantes": 34,
+      "porcentajeAnual": 21.8,
+      "esPico": true
+    },
+    {
+      "mes": "Febrero",
+      "sustentaciones": 0,
+      "carrerasParticipantes": 0,
+      "porcentajeAnual": 0,
+      "observacion": "Suspensión académica"
+    },
+    {
+      "mes": "Marzo",
+      "sustentaciones": 3,
+      "carrerasParticipantes": 1,
+      "porcentajeAnual": 0.1
+    },
+    {
+      "mes": "Abril",
+      "sustentaciones": 84,
+      "carrerasParticipantes": 25,
+      "porcentajeAnual": 3.9
+    },
+    {
+      "mes": "Mayo",
+      "sustentaciones": 149,
+      "carrerasParticipantes": 32,
+      "porcentajeAnual": 6.9
+    },
+    {
+      "mes": "Junio",
+      "sustentaciones": 137,
+      "carrerasParticipantes": 34,
+      "porcentajeAnual": 6.3
+    },
+    {
+      "mes": "Julio",
+      "sustentaciones": 203,
+      "carrerasParticipantes": 34,
+      "porcentajeAnual": 9.4
+    },
+    {
+      "mes": "Agosto",
+      "sustentaciones": 126,
+      "carrerasParticipantes": 30,
+      "porcentajeAnual": 5.8
+    },
+    {
+      "mes": "Septiembre",
+      "sustentaciones": 124,
+      "carrerasParticipantes": 32,
+      "porcentajeAnual": 5.7
+    },
+    {
+      "mes": "Octubre",
+      "sustentaciones": 156,
+      "carrerasParticipantes": 30,
+      "porcentajeAnual": 7.2
+    },
+    {
+      "mes": "Noviembre",
+      "sustentaciones": 127,
+      "carrerasParticipantes": 31,
+      "porcentajeAnual": 5.9
+    },
+    {
+      "mes": "Diciembre",
+      "sustentaciones": 581,
+      "carrerasParticipantes": 35,
+      "porcentajeAnual": 26.9,
+      "esPico": true,
+      "esMaximoHistorico": true
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "summary": {
+    "totalDatabases": 2,
+    "totalTables": 91,
+    "totalRecords": 4909256,
+    "description": "Sistema completo de gestión de investigación VRI-UNAP"
+  },
+  "databases": [
+    {
+      "name": "vriunap_absmain",
+      "fullName": "VRI UNAP - Abstract Main",
+      "description": "Base de datos de gestión de docentes y currículos vitae",
+      "category": "Recursos Humanos",
+      "tables": 45,
+      "tablasBase": 37,
+      "vistas": 8,
+      "records": 37149,
+      "icon": "users",
+      "color": "#ec4899",
+      "topTables": [
+        {
+          "name": "tbllogdocentes",
+          "records": 16086,
+          "percentage": 43.3,
+          "description": "Registro de actividades y auditoría de docentes en el sistema",
+          "category": "Auditoría"
+        },
+        {
+          "name": "dicpartes",
+          "records": 9554,
+          "percentage": 25.7,
+          "description": "Diccionario de partes y secciones del sistema",
+          "category": "Catálogos"
+        },
+        {
+          "name": "ubidistritos",
+          "records": 2051,
+          "percentage": 5.5,
+          "description": "Catálogo de distritos del Perú",
+          "category": "Geográficos"
+        },
+        {
+          "name": "tbldocentes",
+          "records": 1704,
+          "percentage": 4.6,
+          "description": "Registro maestro de docentes de la universidad",
+          "category": "Principal"
+        },
+        {
+          "name": "tbldocentesbak2",
+          "records": 1551,
+          "percentage": 4.2,
+          "description": "Respaldo de información de docentes",
+          "category": "Backups"
+        },
+        {
+          "name": "dicairhs",
+          "records": 1291,
+          "percentage": 3.5,
+          "description": "Directorio de la Asociación de Investigadores en Recursos Humanos",
+          "category": "Catálogos"
+        },
+        {
+          "name": "cvdocumentos",
+          "records": 1189,
+          "percentage": 3.2,
+          "description": "Documentos adjuntos en currículos vitae",
+          "category": "CV"
+        },
+        {
+          "name": "dicdocindex",
+          "records": 835,
+          "percentage": 2.2,
+          "description": "Índice de documentos del sistema",
+          "category": "Índices"
+        },
+        {
+          "name": "cvarticulos",
+          "records": 753,
+          "percentage": 2.0,
+          "description": "Artículos científicos publicados por docentes",
+          "category": "CV"
+        },
+        {
+          "name": "cvextras",
+          "records": 399,
+          "percentage": 1.1,
+          "description": "Información adicional en currículos vitae",
+          "category": "CV"
+        }
+      ],
+      "otherRelevantTables": [
+        {
+          "name": "tbldocasesors",
+          "records": 96,
+          "description": "Registro de docentes asesores de tesis"
+        },
+        {
+          "name": "tbllineas",
+          "records": 257,
+          "description": "Líneas de investigación institucionales"
+        },
+        {
+          "name": "dicfacultades",
+          "records": 21,
+          "description": "Catálogo de facultades de la universidad"
+        },
+        {
+          "name": "diccarreras",
+          "records": 36,
+          "description": "Catálogo de carreras profesionales"
+        }
+      ]
+    },
+    {
+      "name": "vriunap_pilar3",
+      "fullName": "VRI UNAP - Pilar 3 (Producción)",
+      "description": "Base de datos principal de gestión de tesis, trámites y sustentaciones",
+      "category": "Gestión Académica",
+      "tables": 46,
+      "tablasBase": 35,
+      "vistas": 11,
+      "records": 4872107,
+      "icon": "book-open",
+      "color": "#e879f9",
+      "topTables": [
+        {
+          "name": "loglogins",
+          "records": 3047807,
+          "percentage": 62.6,
+          "description": "Registro histórico de accesos al sistema (auditoría de seguridad)",
+          "category": "Auditoría"
+        },
+        {
+          "name": "logcorreos",
+          "records": 456171,
+          "percentage": 9.4,
+          "description": "Log de correos electrónicos enviados por el sistema",
+          "category": "Auditoría"
+        },
+        {
+          "name": "logtramites",
+          "records": 371767,
+          "percentage": 7.6,
+          "description": "Log de acciones y cambios en trámites de tesis",
+          "category": "Auditoría"
+        },
+        {
+          "name": "tblcorrects",
+          "records": 366662,
+          "percentage": 7.5,
+          "description": "Registro de correcciones realizadas en documentos",
+          "category": "Gestión"
+        },
+        {
+          "name": "logcordinads",
+          "records": 229495,
+          "percentage": 4.7,
+          "description": "Log de coordinaciones y comunicaciones institucionales",
+          "category": "Auditoría"
+        },
+        {
+          "name": "testramsdet",
+          "records": 91441,
+          "percentage": 1.9,
+          "description": "Detalles y metadatos de trámites de tesis",
+          "category": "Gestión"
+        },
+        {
+          "name": "testramdoc",
+          "records": 70394,
+          "percentage": 1.4,
+          "description": "Documentos adjuntos a trámites de tesis",
+          "category": "Gestión"
+        },
+        {
+          "name": "tesjucambios",
+          "records": 63892,
+          "percentage": 1.3,
+          "description": "Registro de cambios de jurados en tesis",
+          "category": "Gestión"
+        },
+        {
+          "name": "tblmemos",
+          "records": 36096,
+          "percentage": 0.7,
+          "description": "Memorándums y comunicaciones oficiales",
+          "category": "Documentos"
+        },
+        {
+          "name": "testramites",
+          "records": 34129,
+          "percentage": 0.7,
+          "description": "Registro principal de trámites de tesis",
+          "category": "Principal"
+        },
+        {
+          "name": "tbltesistas",
+          "records": 26794,
+          "percentage": 0.5,
+          "description": "Registro de estudiantes tesistas",
+          "category": "Principal"
+        },
+        {
+          "name": "testramitesbak",
+          "records": 25665,
+          "percentage": 0.5,
+          "description": "Respaldo de trámites de tesis",
+          "category": "Backups"
+        },
+        {
+          "name": "testramsbach",
+          "records": 9788,
+          "percentage": 0.2,
+          "description": "Trámites específicos de grado de bachiller",
+          "category": "Gestión"
+        },
+        {
+          "name": "tessustens",
+          "records": 9581,
+          "percentage": 0.2,
+          "description": "Registro de sustentaciones de tesis realizadas",
+          "category": "Principal"
+        },
+        {
+          "name": "tesproyhabs",
+          "records": 7775,
+          "percentage": 0.2,
+          "description": "Proyectos de tesis habilitados para ejecución",
+          "category": "Gestión"
+        }
+      ],
+      "otherRelevantTables": [
+        {
+          "name": "tessustenssolic",
+          "records": 6230,
+          "description": "Solicitudes de sustentación de tesis"
+        },
+        {
+          "name": "tessustenact",
+          "records": 6223,
+          "description": "Actas de sustentación de tesis"
+        },
+        {
+          "name": "doclineas",
+          "records": 5746,
+          "description": "Líneas de investigación asignadas a docentes"
+        },
+        {
+          "name": "docestudios",
+          "records": 2703,
+          "description": "Estudios académicos de docentes"
+        },
+        {
+          "name": "repositorio",
+          "records": 1360,
+          "description": "Repositorio institucional de trabajos de investigación"
+        }
+      ]
+    }
+  ],
+  "mainEntities": [
+    {
+      "entity": "Docentes",
+      "description": "Personal docente de la universidad",
+      "total": 1704,
+      "unique": 1704,
+      "duplicates": 0,
+      "status": "clean",
+      "database": "vriunap_absmain",
+      "icon": "user-check",
+      "color": "#ec4899"
+    },
+    {
+      "entity": "Tesistas",
+      "description": "Estudiantes que realizan tesis de grado",
+      "total": 26794,
+      "unique": 26275,
+      "duplicates": 519,
+      "duplicatePercentage": 1.94,
+      "status": "warning",
+      "database": "vriunap_pilar3",
+      "icon": "users",
+      "color": "#f59e0b",
+      "duplicateDetails": {
+        "totalDuplicatedDNIs": 507,
+        "registeredThreeTimes": 2,
+        "registeredTwoTimes": 508,
+        "exampleDNIs": ["44261903", "42099842"]
+      }
+    },
+    {
+      "entity": "Trámites",
+      "description": "Trámites de tesis en el sistema",
+      "total": 34129,
+      "unique": 34122,
+      "duplicates": 7,
+      "duplicatePercentage": 0.02,
+      "status": "clean",
+      "database": "vriunap_pilar3",
+      "icon": "file-text",
+      "color": "#e879f9"
+    },
+    {
+      "entity": "Sustentaciones",
+      "description": "Sustentaciones de tesis realizadas",
+      "total": 9581,
+      "unique": 9581,
+      "duplicates": 0,
+      "status": "clean",
+      "database": "vriunap_pilar3",
+      "icon": "award",
+      "color": "#8b5cf6"
+    }
+  ],
+  "systemMetrics": {
+    "logsAndAudit": {
+      "totalLogins": 3047807,
+      "totalEmails": 456171,
+      "totalTramiteLog": 371767,
+      "totalCorrections": 366662,
+      "totalMemos": 36096,
+      "totalJuryChanges": 63892
+    },
+    "repository": {
+      "totalDocuments": 1360,
+      "description": "Documentos en repositorio institucional"
+    }
+  },
+  "observations": [
+    {
+      "type": "success",
+      "title": "Bases de datos complementarias",
+      "description": "Las 2 bases de datos son complementarias, no duplicadas. vriunap_absmain gestiona docentes y vriunap_pilar3 gestiona tesis y trámites."
+    },
+    {
+      "type": "warning",
+      "title": "Duplicados en tesistas",
+      "description": "Se detectaron 519 tesistas duplicados (1.94% del total), probablemente por registro múltiple de la misma persona en diferentes procesos."
+    },
+    {
+      "type": "success",
+      "title": "Base de docentes limpia",
+      "description": "La base de datos de docentes está completamente limpia, sin duplicados detectados."
+    },
+    {
+      "type": "info",
+      "title": "Sistema de auditoría robusto",
+      "description": "El sistema cuenta con más de 3 millones de logins registrados, 456 mil correos enviados y 371 mil acciones en trámites auditadas."
+    },
+    {
+      "type": "info",
+      "title": "Volumen de datos",
+      "description": "El sistema maneja un total de 4.9 millones de registros distribuidos en 91 tablas."
+    }
+  ],
+  "metadata": {
+    "analysisDate": "2025-10-20",
+    "tool": "Claude Code + MCP MySQL",
+    "period": "2016-04-21 a 2025-10-13"
+  }
+}

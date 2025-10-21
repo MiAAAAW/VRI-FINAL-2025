@@ -1,0 +1,559 @@
+{
+  "resumenGeneral": {
+    "titulo": "Indicadores Clave de la Plataforma PILAR - UNAP",
+    "periodo": "2016-04-20 a 2025-10-14",
+    "ultimaActualizacion": "14 de Octubre, 2025"
+  },
+  "kpisGenerales": [
+    {
+      "id": "total-registros",
+      "nombre": "Total de Registros en el Sistema",
+      "valor": 4909256,
+      "formato": "number",
+      "icono": "database",
+      "color": "#ec4899",
+      "descripcion": "Registros totales en ambas bases de datos",
+      "tendencia": "stable"
+    },
+    {
+      "id": "total-bases-datos",
+      "nombre": "Bases de Datos",
+      "valor": 2,
+      "formato": "number",
+      "icono": "server",
+      "color": "#8b5cf6",
+      "descripcion": "Sistemas de base de datos complementarios",
+      "tendencia": "stable"
+    },
+    {
+      "id": "total-tablas",
+      "nombre": "Total de Tablas",
+      "valor": 91,
+      "formato": "number",
+      "icono": "table",
+      "color": "#a855f7",
+      "descripcion": "Tablas y vistas en ambas bases de datos",
+      "tendencia": "stable"
+    },
+    {
+      "id": "periodo-operacion",
+      "nombre": "Años de Operación",
+      "valor": 10,
+      "formato": "number",
+      "unidad": "años",
+      "icono": "calendar",
+      "color": "#d946ef",
+      "descripcion": "Década de excelencia en gestión de tesis (2016-2025)",
+      "tendencia": "up",
+      "highlight": true
+    }
+  ],
+  "kpisPersonas": [
+    {
+      "id": "total-docentes",
+      "nombre": "Docentes Registrados",
+      "valor": 1704,
+      "formato": "number",
+      "icono": "users",
+      "color": "#ec4899",
+      "descripcion": "Docentes únicos en el sistema",
+      "tendencia": "stable",
+      "calidad": "excellent",
+      "duplicados": 0,
+      "tasaDuplicacion": 0
+    },
+    {
+      "id": "total-tesistas",
+      "nombre": "Tesistas Registrados",
+      "valor": 26794,
+      "formato": "number",
+      "icono": "user-graduate",
+      "color": "#f59e0b",
+      "descripcion": "Estudiantes tesistas totales registrados en el sistema",
+      "tendencia": "up",
+      "calidad": "good",
+      "tesistasUnicos": 26274,
+      "duplicados": 520,
+      "tasaDuplicacion": 1.94
+    },
+    {
+      "id": "total-graduados",
+      "nombre": "Graduados Totales",
+      "valor": 10943,
+      "formato": "number",
+      "icono": "award",
+      "color": "#ec4899",
+      "descripcion": "Tesistas que completaron sustentación exitosamente (2016-2025)",
+      "tendencia": "up",
+      "highlight": true,
+      "calidad": "excellent"
+    },
+    {
+      "id": "docentes-participantes",
+      "nombre": "Docentes Participantes",
+      "valor": 1498,
+      "formato": "number",
+      "icono": "user-check",
+      "color": "#a855f7",
+      "descripcion": "Docentes que participaron en proyectos de tesis (asesores y jurados)",
+      "tendencia": "up"
+    },
+    {
+      "id": "lineas-investigacion",
+      "nombre": "Líneas de Investigación",
+      "valor": 257,
+      "formato": "number",
+      "icono": "git-branch",
+      "color": "#d946ef",
+      "descripcion": "Líneas de investigación institucionales",
+      "tendencia": "stable"
+    }
+  ],
+  "kpisTramites": [
+    {
+      "id": "total-tramites",
+      "nombre": "Total de Trámites",
+      "valor": 34129,
+      "formato": "number",
+      "icono": "file-text",
+      "color": "#e879f9",
+      "descripcion": "Trámites totales en el sistema (2016-2025)",
+      "tendencia": "up",
+      "calidad": "excellent",
+      "duplicados": 7,
+      "tasaDuplicacion": 0.02
+    },
+    {
+      "id": "tramites-2025",
+      "nombre": "Trámites 2025",
+      "valor": 3107,
+      "formato": "number",
+      "icono": "trending-up",
+      "color": "#f472b6",
+      "descripcion": "Trámites registrados en 2025 (hasta octubre)",
+      "tendencia": "up",
+      "parcial": true
+    },
+    {
+      "id": "tramites-activos",
+      "nombre": "Trámites Activos (Tipos 1,2,3)",
+      "valor": 14409,
+      "formato": "number",
+      "icono": "activity",
+      "color": "#c084fc",
+      "descripcion": "Trámites en sistemas activos de gestión",
+      "tendencia": "up"
+    },
+    {
+      "id": "promedio-anual",
+      "nombre": "Promedio Anual de Trámites",
+      "valor": 3413,
+      "formato": "number",
+      "icono": "bar-chart",
+      "color": "#f9a8d4",
+      "descripcion": "Promedio de trámites por año (2016-2025)",
+      "tendencia": "stable"
+    }
+  ],
+  "kpisSustentaciones": [
+    {
+      "id": "total-sustentaciones",
+      "nombre": "Total Sustentaciones",
+      "valor": 9574,
+      "formato": "number",
+      "icono": "award",
+      "color": "#8b5cf6",
+      "descripcion": "Tesis sustentadas exitosamente (2016-2025)",
+      "tendencia": "up",
+      "calidad": "excellent",
+      "duplicados": 0
+    },
+    {
+      "id": "sustentaciones-exitosas",
+      "nombre": "Sustentaciones Exitosas",
+      "valor": 9310,
+      "formato": "number",
+      "icono": "check-circle",
+      "color": "#a855f7",
+      "descripcion": "Sustentaciones completadas exitosamente",
+      "tendencia": "up"
+    },
+    {
+      "id": "tasa-exito-sustentacion",
+      "nombre": "Tasa de Éxito",
+      "valor": 99.68,
+      "formato": "percentage",
+      "icono": "percent",
+      "color": "#c084fc",
+      "descripcion": "Porcentaje de sustentaciones exitosas",
+      "tendencia": "stable",
+      "calidad": "excellent"
+    },
+    {
+      "id": "sustentaciones-2024",
+      "nombre": "Sustentaciones 2024 (Récord Histórico)",
+      "valor": 2162,
+      "formato": "number",
+      "icono": "trophy",
+      "color": "#e879f9",
+      "descripcion": "Año récord: 2,162 sustentaciones (doble que 2023)",
+      "tendencia": "up",
+      "highlight": true,
+      "crecimientoVs2023": 101.6
+    },
+    {
+      "id": "promedio-sustentaciones",
+      "nombre": "Promedio Anual de Graduados",
+      "valor": 1065,
+      "formato": "number",
+      "icono": "activity",
+      "color": "#f0abfc",
+      "descripcion": "Promedio de graduados por año (2016-2025)",
+      "tendencia": "up"
+    }
+  ],
+  "kpisSistemasTesis": [
+    {
+      "id": "tipo1-total",
+      "nombre": "Tipo 1 - Etapa de Proyectos",
+      "valor": 34143,
+      "formato": "number",
+      "icono": "file-plus",
+      "color": "#ec4899",
+      "descripcion": "Trámites que pasaron por etapa de proyectos (Iteraciones 1-2) - 2016-2025",
+      "tendencia": "up",
+      "estado": "activo",
+      "highlight": true
+    },
+    {
+      "id": "tipo2-total",
+      "nombre": "Tipo 2 - Etapa de Borradores",
+      "valor": 16765,
+      "formato": "number",
+      "icono": "file-text",
+      "color": "#f59e0b",
+      "descripcion": "Trámites que pasaron por etapa de borradores (Iteraciones 3-4) - 2016-2025",
+      "tendencia": "up",
+      "estado": "activo"
+    },
+    {
+      "id": "tipo3-total",
+      "nombre": "Tipo 3 - Etapa de Sustentación",
+      "valor": 9538,
+      "formato": "number",
+      "icono": "book",
+      "color": "#ef4444",
+      "descripcion": "Trámites que llegaron a etapa de sustentación (Iteración 5) - 2016-2025",
+      "tendencia": "up",
+      "estado": "completado"
+    },
+    {
+      "id": "flujo-completo",
+      "nombre": "Tasa de Flujo Completo",
+      "valor": 27.9,
+      "formato": "percentage",
+      "icono": "check-circle",
+      "color": "#8b5cf6",
+      "descripcion": "Porcentaje de proyectos que completaron todo el flujo (9,538 / 34,143)",
+      "tendencia": "stable"
+    }
+  ],
+  "kpisAuditoria": [
+    {
+      "id": "total-logins",
+      "nombre": "Total de Accesos al Sistema",
+      "valor": 3047807,
+      "formato": "number",
+      "icono": "log-in",
+      "color": "#a855f7",
+      "descripcion": "Registros históricos de logins",
+      "tendencia": "up"
+    },
+    {
+      "id": "total-correos",
+      "nombre": "Correos Enviados",
+      "valor": 456171,
+      "formato": "number",
+      "icono": "mail",
+      "color": "#c084fc",
+      "descripcion": "Total de correos electrónicos del sistema",
+      "tendencia": "up"
+    },
+    {
+      "id": "log-tramites",
+      "nombre": "Acciones en Trámites",
+      "valor": 371767,
+      "formato": "number",
+      "icono": "activity",
+      "color": "#d946ef",
+      "descripcion": "Log de acciones en trámites",
+      "tendencia": "up"
+    },
+    {
+      "id": "total-correcciones",
+      "nombre": "Correcciones Realizadas",
+      "valor": 366662,
+      "formato": "number",
+      "icono": "edit-2",
+      "color": "#e879f9",
+      "descripcion": "Total de correcciones documentadas",
+      "tendencia": "up"
+    },
+    {
+      "id": "cambios-jurado",
+      "nombre": "Cambios de Jurado",
+      "valor": 63892,
+      "formato": "number",
+      "icono": "users",
+      "color": "#f0abfc",
+      "descripcion": "Cambios de jurado registrados",
+      "tendencia": "stable"
+    },
+    {
+      "id": "memos-generados",
+      "nombre": "Memorándums Generados",
+      "valor": 36096,
+      "formato": "number",
+      "icono": "file",
+      "color": "#fae8ff",
+      "descripcion": "Total de memorándums oficiales",
+      "tendencia": "up"
+    }
+  ],
+  "kpisRepositorio": [
+    {
+      "id": "documentos-repositorio",
+      "nombre": "Documentos en Repositorio",
+      "valor": 1360,
+      "formato": "number",
+      "icono": "archive",
+      "color": "#d946ef",
+      "descripcion": "Trabajos en repositorio institucional",
+      "tendencia": "up"
+    },
+    {
+      "id": "articulos-docentes",
+      "nombre": "Artículos Publicados",
+      "valor": 753,
+      "formato": "number",
+      "icono": "file-text",
+      "color": "#e879f9",
+      "descripcion": "Artículos científicos de docentes",
+      "tendencia": "stable"
+    },
+    {
+      "id": "documentos-cv",
+      "nombre": "Documentos en CVs",
+      "valor": 1189,
+      "formato": "number",
+      "icono": "paperclip",
+      "color": "#f0abfc",
+      "descripcion": "Documentos adjuntos en currículos",
+      "tendencia": "stable"
+    }
+  ],
+  "kpisEficiencia": [
+    {
+      "id": "tiempo-promedio-sustentacion",
+      "nombre": "Tiempo Promedio de Sustentación",
+      "valor": 1.6,
+      "formato": "number",
+      "unidad": "años",
+      "icono": "clock",
+      "color": "#c084fc",
+      "descripcion": "Tiempo promedio entre registro y sustentación",
+      "tendencia": "down",
+      "note": "La tendencia bajista es positiva (menos tiempo)"
+    },
+    {
+      "id": "mejora-tiempo-2024",
+      "nombre": "Tiempo Sustentación 2024",
+      "valor": 0.9,
+      "formato": "number",
+      "unidad": "años",
+      "icono": "zap",
+      "color": "#f9a8d4",
+      "descripcion": "313 días promedio en 2024 (mejora del 50% desde 2019)",
+      "tendencia": "down",
+      "highlight": true,
+      "mejoraPorcentaje": 50.0,
+      "diasPromedio": 313
+    },
+    {
+      "id": "tasa-sustentacion-mismo-ano",
+      "nombre": "Sustentación Mismo Año (2024)",
+      "valor": 33,
+      "formato": "percentage",
+      "icono": "fast-forward",
+      "color": "#fbcfe8",
+      "descripcion": "Tesis sustentadas el mismo año de registro",
+      "tendencia": "up",
+      "highlight": true
+    },
+    {
+      "id": "reduccion-backlog-2024",
+      "nombre": "Incremento Sustentaciones 2024",
+      "valor": 100.5,
+      "formato": "percentage",
+      "icono": "trending-up",
+      "color": "#fce7f3",
+      "descripcion": "Incremento vs 2023 (esfuerzo backlog)",
+      "tendencia": "up"
+    }
+  ],
+  "kpisTransicion": [
+    {
+      "id": "adopcion-tipo1-2025",
+      "nombre": "Adopción Tipo 1 en 2025",
+      "valor": 94.7,
+      "formato": "percentage",
+      "icono": "arrow-up-circle",
+      "color": "#ec4899",
+      "descripcion": "Porcentaje de trámites en sistema nuevo",
+      "tendencia": "up",
+      "highlight": true
+    },
+    {
+      "id": "caida-tipo3-2025",
+      "nombre": "Tipo 3 en 2025",
+      "valor": 0.9,
+      "formato": "percentage",
+      "icono": "arrow-down-circle",
+      "color": "#ef4444",
+      "descripcion": "Tipo 3 prácticamente descontinuado",
+      "tendencia": "down"
+    },
+    {
+      "id": "crecimiento-tipo1",
+      "nombre": "Crecimiento Tipo 1 (2023-2024)",
+      "valor": 561.9,
+      "formato": "percentage",
+      "icono": "trending-up",
+      "color": "#e879f9",
+      "descripcion": "Crecimiento de 218 a 1443 registros",
+      "tendencia": "up"
+    },
+    {
+      "id": "caida-tipo2-2025",
+      "nombre": "Caída Tipo 2 en 2025",
+      "valor": 92,
+      "formato": "percentage",
+      "icono": "alert-triangle",
+      "color": "#f59e0b",
+      "descripcion": "Caída de 856 a 71 (posible descontinuación)",
+      "tendencia": "down"
+    }
+  ],
+  "kpisCalidadDatos": [
+    {
+      "id": "calidad-docentes",
+      "nombre": "Calidad Datos Docentes",
+      "valor": 100,
+      "formato": "percentage",
+      "icono": "shield-check",
+      "color": "#e879f9",
+      "descripcion": "Sin duplicados detectados",
+      "tendencia": "stable",
+      "nivel": "excellent"
+    },
+    {
+      "id": "calidad-tramites",
+      "nombre": "Calidad Datos Trámites",
+      "valor": 99.98,
+      "formato": "percentage",
+      "icono": "shield",
+      "color": "#f472b6",
+      "descripcion": "Solo 0.02% de duplicados",
+      "tendencia": "stable",
+      "nivel": "excellent"
+    },
+    {
+      "id": "calidad-sustentaciones",
+      "nombre": "Calidad Datos Sustentaciones",
+      "valor": 100,
+      "formato": "percentage",
+      "icono": "shield-check",
+      "color": "#e879f9",
+      "descripcion": "Sin duplicados detectados",
+      "tendencia": "stable",
+      "nivel": "excellent"
+    },
+    {
+      "id": "calidad-tesistas",
+      "nombre": "Calidad Datos Tesistas",
+      "valor": 98.06,
+      "formato": "percentage",
+      "icono": "shield",
+      "color": "#f59e0b",
+      "descripcion": "1.94% de duplicados detectados",
+      "tendencia": "stable",
+      "nivel": "good"
+    }
+  ],
+  "alertas": [
+    {
+      "tipo": "warning",
+      "titulo": "290 Tesis de 2018 en Estado 'En Proceso'",
+      "descripcion": "Único año con tesis pendientes, requiere revisión y seguimiento",
+      "prioridad": "alta",
+      "kpiRelacionado": "tipo3-total"
+    },
+    {
+      "tipo": "info",
+      "titulo": "Reducción Etapa Borradores (Tipo 2)",
+      "descripcion": "Caída del 92% en 2025 en trámites de borradores",
+      "prioridad": "media",
+      "kpiRelacionado": "tipo2-total"
+    },
+    {
+      "tipo": "success",
+      "titulo": "Adopción de Etapa Proyectos (Tipo 1)",
+      "descripcion": "94.7% de adopción en 2025, etapa de proyectos es la principal",
+      "prioridad": "baja",
+      "kpiRelacionado": "tipo1-total"
+    },
+    {
+      "tipo": "warning",
+      "titulo": "519 Tesistas Duplicados",
+      "descripcion": "1.94% de duplicación, revisar registros múltiples",
+      "prioridad": "media",
+      "kpiRelacionado": "total-tesistas"
+    }
+  ],
+  "logros": [
+    {
+      "titulo": "10 Años de Excelencia",
+      "descripcion": "Una década transformando la gestión de tesis en la UNAP",
+      "icono": "trophy",
+      "color": "#fbbf24"
+    },
+    {
+      "titulo": "10,943 Graduados Totales",
+      "descripcion": "Tesistas que completaron exitosamente su sustentación (2016-2025)",
+      "icono": "award",
+      "color": "#ec4899"
+    },
+    {
+      "titulo": "Año Récord 2024",
+      "descripcion": "2,162 sustentaciones - doble que 2023 (101.6% de crecimiento)",
+      "icono": "zap",
+      "color": "#e879f9"
+    },
+    {
+      "titulo": "Reducción 50% en Tiempo",
+      "descripcion": "De 1.8 años (2019) a 0.9 años (2024) promedio de graduación",
+      "icono": "check-circle",
+      "color": "#8b5cf6"
+    }
+  ],
+  "metadata": {
+    "version": "2.0.0",
+    "generado": "14 de Octubre, 2025",
+    "fuente": "Plataforma PILAR - Universidad Nacional del Altiplano (UNAP)",
+    "nombreCompleto": "Plataforma de Investigación Universitaria Integrada a la Labor Académica con Responsabilidad",
+    "periodo": "2016-04-20 a 2025-10-14",
+    "añosOperacion": 10,
+    "totalKPIs": 49,
+    "baseDatos": ["vriunap_absmain", "vriunap_pilar3"]
+  }
+}

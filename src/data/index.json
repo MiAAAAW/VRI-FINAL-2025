@@ -1,0 +1,297 @@
+{
+  "descripcion": "Índice de archivos de datos disponibles para el Dashboard VRI-UNAP",
+  "version": "1.0.0",
+  "generado": "2025-10-20",
+  "archivos": [
+    {
+      "nombre": "databases.json",
+      "ruta": "./databases.json",
+      "titulo": "Información de Bases de Datos",
+      "descripcion": "Estructura completa de las 2 bases de datos del sistema, con tablas, registros y entidades principales",
+      "contenido": {
+        "summary": "Resumen general del sistema de bases de datos",
+        "databases": "Array con detalles de vriunap_absmain y vriunap_pilar3",
+        "mainEntities": "Entidades principales (Docentes, Tesistas, Trámites, Sustentaciones)",
+        "systemMetrics": "Métricas del sistema (logs, auditoría, repositorio)",
+        "observations": "Observaciones y alertas importantes"
+      },
+      "usoPrincipal": [
+        "Vista general del sistema",
+        "Comparación de bases de datos",
+        "Análisis de calidad de datos",
+        "Métricas de auditoría"
+      ],
+      "componentes": [
+        "DatabaseOverview",
+        "DataQualityDashboard",
+        "SystemMetrics"
+      ]
+    },
+    {
+      "nombre": "tramites.json",
+      "ruta": "./tramites.json",
+      "titulo": "Datos de Trámites de Tesis",
+      "descripcion": "Análisis completo de los 34,129 trámites por tipo (Tipo 1, 2, 3) y año (2016-2025)",
+      "contenido": {
+        "summary": "Resumen de trámites y tipos activos",
+        "byYear": "Array con datos anuales de todos los tipos",
+        "tipo3": "Análisis detallado del sistema de sustentaci�n",
+        "tipo1": "Análisis del sistema de proyectos",
+        "tipo2": "Análisis del sistema de borradores",
+        "transicionSistema": "Evolución de la transición entre sistemas",
+        "insights": "Insights y hallazgos clave"
+      },
+      "usoPrincipal": [
+        "Evolución temporal de trámites",
+        "Comparación entre sistemas",
+        "Análisis de transición",
+        "Distribución por estados"
+      ],
+      "componentes": [
+        "TramitesOverview",
+        "TramitesByYear",
+        "SystemComparison",
+        "TransitionAnalysis"
+      ]
+    },
+    {
+      "nombre": "sustentaciones.json",
+      "ruta": "./sustentaciones.json",
+      "titulo": "Datos de Sustentaciones de Tesis",
+      "descripcion": "Análisis de las 9,310 sustentaciones exitosas y el patrón de tiempo entre registro y sustentación",
+      "contenido": {
+        "summary": "Resumen de sustentaciones",
+        "byYear": "Sustentaciones anuales con crecimiento",
+        "patronRegistroVsSustentacion": "Análisis del tiempo entre registro y sustentación",
+        "tendencias": "Tendencias por periodos históricos",
+        "metricas": "Métricas de tiempo y eficiencia",
+        "insights": "Hallazgos importantes"
+      },
+      "usoPrincipal": [
+        "Análisis temporal de sustentaciones",
+        "Patrón registro vs sustentación",
+        "Eficiencia del sistema",
+        "Tendencias históricas"
+      ],
+      "componentes": [
+        "SustentacionesOverview",
+        "SustentacionesByYear",
+        "TimePatternAnalysis",
+        "EfficiencyMetrics"
+      ]
+    },
+    {
+      "nombre": "kpis.json",
+      "ruta": "./kpis.json",
+      "titulo": "Indicadores Clave de Desempeño (KPIs)",
+      "descripcion": "48 KPIs organizados en 10 categorías para visualización en tarjetas y métricas",
+      "contenido": {
+        "resumenGeneral": "Título y periodo del sistema",
+        "kpisGenerales": "KPIs del sistema general",
+        "kpisPersonas": "KPIs de docentes y tesistas",
+        "kpisTramites": "KPIs de trámites",
+        "kpisSustentaciones": "KPIs de sustentaciones",
+        "kpisSistemasTesis": "KPIs de sistemas Tipo 1, 2, 3",
+        "kpisAuditoria": "KPIs de auditoría y logs",
+        "kpisRepositorio": "KPIs de repositorio",
+        "kpisEficiencia": "KPIs de eficiencia temporal",
+        "kpisTransicion": "KPIs de transición de sistemas",
+        "kpisCalidadDatos": "KPIs de calidad de datos",
+        "alertas": "Alertas importantes",
+        "logros": "Logros destacados del sistema"
+      },
+      "usoPrincipal": [
+        "Dashboard principal de métricas",
+        "Tarjetas de KPIs",
+        "Visualización de alertas",
+        "Resumen ejecutivo"
+      ],
+      "componentes": [
+        "KPIDashboard",
+        "KPICards",
+        "AlertsPanel",
+        "AchievementsBadges"
+      ]
+    },
+    {
+      "nombre": "charts-data.json",
+      "ruta": "./charts-data.json",
+      "titulo": "Datos Pre-procesados para Gráficos",
+      "descripcion": "15 conjuntos de datos listos para visualización en diferentes tipos de gráficos",
+      "contenido": {
+        "graficos": {
+          "tramitesPorAnoLinea": "Gráfico de línea de evolución de trámites",
+          "tramitesPorAnoBarrasApiladas": "Gráfico de barras apiladas de composición",
+          "sustentacionesPorAno": "Gráfico de barras de sustentaciones",
+          "transicionSistema": "Gráfico de área apilada de transición",
+          "estadosTipo3": "Gráfico circular de estados Tipo 3",
+          "estadosTipo1": "Gráfico circular de estados Tipo 1",
+          "tiempoSustentacion": "Gráfico de línea de tiempo promedio",
+          "top10Tablas": "Gráfico de barras horizontales de tablas",
+          "comparacionBases": "Gráfico de barras agrupadas",
+          "calidadDatos": "Gráfico de barras 100% apiladas",
+          "evolucionTipo1": "Gráfico de área apilada",
+          "distribucionTramitesActivos": "Gráfico dona de distribución",
+          "patronSustentacion": "Gráfico de barras agrupadas"
+        },
+        "tablasComparativas": {
+          "comparacionSistemas": "Tabla comparativa de sistemas",
+          "evolucionAnual": "Tabla de resumen anual"
+        }
+      },
+      "usoPrincipal": [
+        "Implementación de gráficos React",
+        "Visualizaciones con Recharts/Chart.js",
+        "Tablas comparativas",
+        "Dashboards interactivos"
+      ],
+      "componentes": [
+        "LineChart",
+        "BarChart",
+        "PieChart",
+        "AreaChart",
+        "ComparativeTables"
+      ]
+    },
+    {
+      "nombre": "metadata.json",
+      "ruta": "./metadata.json",
+      "titulo": "Glosario y Metadatos del Sistema",
+      "descripcion": "Definiciones de 18 términos, 28 estados, 5 periodos históricos y guías de interpretación",
+      "contenido": {
+        "glosario": "Definiciones detalladas de todos los términos técnicos",
+        "estadosDetallados": "Flujos de estados para Tipo 1, 2 y 3",
+        "periodosHistoricos": "5 periodos principales en la historia del sistema",
+        "metricas": "Definiciones de métricas y fórmulas de cálculo",
+        "colorCoding": "Códigos de colores para consistencia visual",
+        "fuentesDatos": "Información sobre fuentes de datos",
+        "notasImportantes": "Notas críticas para interpretación"
+      },
+      "usoPrincipal": [
+        "Tooltips explicativos",
+        "Ayuda contextual",
+        "Documentación de usuario",
+        "Guías de interpretación"
+      ],
+      "componentes": [
+        "GlossaryPanel",
+        "HelpTooltips",
+        "StateFlowDiagram",
+        "HistoricalTimeline"
+      ]
+    }
+  ],
+  "estadisticas": {
+    "totalArchivos": 5,
+    "totalKPIs": 48,
+    "totalGraficos": 15,
+    "totalTablas": 2,
+    "totalTerminos": 18,
+    "totalEstados": 28,
+    "totalPeriodos": 5
+  },
+  "estructuraRecomendada": {
+    "descripcion": "Estructura recomendada de componentes React para el dashboard",
+    "componentes": {
+      "nivel1_Dashboard": {
+        "nombre": "App.jsx",
+        "descripcion": "Componente principal del dashboard",
+        "importa": [
+          "databases.json",
+          "kpis.json"
+        ]
+      },
+      "nivel2_Secciones": {
+        "Overview": {
+          "nombre": "Overview.jsx",
+          "descripcion": "Vista general del sistema",
+          "importa": ["databases.json", "kpis.json", "charts-data.json"],
+          "visualizaciones": ["KPI Cards", "Comparación Bases", "Sistema Métricas"]
+        },
+        "TramitesAnalysis": {
+          "nombre": "TramitesAnalysis.jsx",
+          "descripcion": "Análisis detallado de trámites",
+          "importa": ["tramites.json", "charts-data.json"],
+          "visualizaciones": ["Evolución Temporal", "Comparación Sistemas", "Estados"]
+        },
+        "SustentacionesAnalysis": {
+          "nombre": "SustentacionesAnalysis.jsx",
+          "descripcion": "Análisis de sustentaciones",
+          "importa": ["sustentaciones.json", "charts-data.json"],
+          "visualizaciones": ["Sustentaciones por Año", "Patrón Temporal", "Eficiencia"]
+        },
+        "TransicionAnalysis": {
+          "nombre": "TransicionAnalysis.jsx",
+          "descripcion": "Análisis de transición de sistemas",
+          "importa": ["tramites.json", "charts-data.json"],
+          "visualizaciones": ["Evolución Adopción", "Comparación Tipos", "Timeline"]
+        },
+        "DataQuality": {
+          "nombre": "DataQuality.jsx",
+          "descripcion": "Dashboard de calidad de datos",
+          "importa": ["databases.json", "kpis.json"],
+          "visualizaciones": ["Duplicados", "Completitud", "Auditoría"]
+        }
+      },
+      "nivel3_Componentes": {
+        "charts": [
+          "LineChart.jsx",
+          "BarChart.jsx",
+          "PieChart.jsx",
+          "AreaChart.jsx",
+          "DonutChart.jsx"
+        ],
+        "cards": [
+          "KPICard.jsx",
+          "MetricCard.jsx",
+          "AlertCard.jsx",
+          "AchievementBadge.jsx"
+        ],
+        "tables": [
+          "ComparativeTable.jsx",
+          "DataTable.jsx"
+        ],
+        "utils": [
+          "Tooltip.jsx",
+          "GlossaryPopover.jsx",
+          "Legend.jsx"
+        ]
+      }
+    }
+  },
+  "ejemploUso": {
+    "descripcion": "Ejemplo de cómo importar y usar los datos en React",
+    "codigo": {
+      "import": "import databasesData from './data/databases.json';\nimport tramitesData from './data/tramites.json';\nimport sustentacionesData from './data/sustentaciones.json';\nimport kpisData from './data/kpis.json';\nimport chartsData from './data/charts-data.json';\nimport metadata from './data/metadata.json';",
+      "uso": "// Acceder a KPIs\nconst totalTramites = kpisData.kpisTramites[0].valor;\n\n// Acceder a datos de gráfico\nconst tramitesPorAno = chartsData.graficos.tramitesPorAnoLinea.datos;\n\n// Acceder a glosario\nconst tipo3Definition = metadata.glosario.terminos.find(\n  t => t.termino === 'Tipo 3 - Etapa de Sustentaci�n'\n);"
+    }
+  },
+  "recomendacionesTecnicas": [
+    {
+      "biblioteca": "Recharts",
+      "uso": "Recomendada para gráficos interactivos (línea, barras, área, pie)",
+      "razon": "Fácil integración con React, componentes declarativos"
+    },
+    {
+      "biblioteca": "Tailwind CSS",
+      "uso": "Estilizado de componentes y layout",
+      "razon": "Sistema de colores ya definido en metadata.json"
+    },
+    {
+      "biblioteca": "React Icons",
+      "uso": "Iconos para KPIs y navegación",
+      "razon": "Iconos especificados en cada KPI"
+    },
+    {
+      "biblioteca": "Framer Motion",
+      "uso": "Animaciones y transiciones",
+      "razon": "Opcional - mejora UX en dashboards"
+    }
+  ],
+  "metadata": {
+    "autor": "Claude Code - AGENTE 1: Data Architect",
+    "fecha": "2025-10-20",
+    "version": "1.0.0",
+    "proposito": "Índice maestro de datos para Dashboard VRI-UNAP"
+  }
+}

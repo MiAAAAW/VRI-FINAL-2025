@@ -1,0 +1,381 @@
+{
+  "summary": {
+    "totalSustentaciones": 9310,
+    "periodo": "2016-2025",
+    "periodoInicio": "2016",
+    "periodoFin": "2025-10",
+    "descripcion": "Registro de sustentaciones de tesis Tipo 3 completadas exitosamente",
+    "tasaExito": 99.68,
+    "promedioAnual": 931
+  },
+  "byYear": [
+    {
+      "year": 2016,
+      "sustentaciones": 12,
+      "percentage": 0.1,
+      "fromYears": {
+        "2016": 12
+      },
+      "note": "Primer año del sistema"
+    },
+    {
+      "year": 2017,
+      "sustentaciones": 587,
+      "percentage": 6.3,
+      "fromYears": {
+        "2016": 384,
+        "2017": 203
+      },
+      "growth": 4792
+    },
+    {
+      "year": 2018,
+      "sustentaciones": 1096,
+      "percentage": 11.8,
+      "fromYears": {
+        "2016": 215,
+        "2017": 733,
+        "2018": 148
+      },
+      "growth": 86.7,
+      "highlight": "Primer año con más de 1000 sustentaciones"
+    },
+    {
+      "year": 2019,
+      "sustentaciones": 987,
+      "percentage": 10.6,
+      "fromYears": {
+        "2016": 45,
+        "2017": 316,
+        "2018": 504,
+        "2019": 122
+      },
+      "growth": -9.9
+    },
+    {
+      "year": 2020,
+      "sustentaciones": 684,
+      "percentage": 7.3,
+      "fromYears": {
+        "2017": 141,
+        "2018": 245,
+        "2019": 293,
+        "2020": 2
+      },
+      "growth": -30.7,
+      "highlight": "Impacto COVID-19: caída del 30.7%"
+    },
+    {
+      "year": 2021,
+      "sustentaciones": 699,
+      "percentage": 7.5,
+      "fromYears": {
+        "2018": 167,
+        "2019": 361,
+        "2020": 114,
+        "2021": 32
+      },
+      "growth": 2.2
+    },
+    {
+      "year": 2022,
+      "sustentaciones": 1012,
+      "percentage": 10.9,
+      "fromYears": {
+        "2018": 25,
+        "2019": 420,
+        "2020": 195,
+        "2021": 315,
+        "2022": 55
+      },
+      "growth": 44.8
+    },
+    {
+      "year": 2023,
+      "sustentaciones": 1076,
+      "percentage": 11.6,
+      "fromYears": {
+        "2019": 16,
+        "2020": 129,
+        "2021": 382,
+        "2022": 494,
+        "2023": 55
+      },
+      "growth": 6.3
+    },
+    {
+      "year": 2024,
+      "sustentaciones": 2157,
+      "percentage": 23.2,
+      "fromYears": {
+        "2020": 2,
+        "2021": 247,
+        "2022": 680,
+        "2023": 938,
+        "2024": 290
+      },
+      "growth": 100.5,
+      "highlight": "Año récord: doble de sustentaciones que 2023"
+    },
+    {
+      "year": 2025,
+      "sustentaciones": 1004,
+      "percentage": 10.8,
+      "fromYears": {
+        "2022": 117,
+        "2023": 293,
+        "2024": 580,
+        "2025": 14
+      },
+      "growth": -53.5,
+      "note": "Datos hasta octubre 2025 (proyección anual: ~1200)",
+      "partial": true,
+      "proyeccionAnual": 1205
+    }
+  ],
+  "patronRegistroVsSustentacion": {
+    "descripcion": "Análisis del tiempo transcurrido entre registro de tesis y su sustentación",
+    "patronTipico": {
+      "mismoAno": {
+        "percentage": 5,
+        "descripcion": "Solo 3-7% sustentan el mismo año que se registran"
+      },
+      "anoMas1": {
+        "percentage": 45,
+        "descripcion": "30-60% sustentan al año siguiente"
+      },
+      "anoMas2": {
+        "percentage": 30,
+        "descripcion": "20-40% sustentan 2 años después"
+      },
+      "anoMas3": {
+        "percentage": 15,
+        "descripcion": "10-20% sustentan 3 años después"
+      }
+    },
+    "detallePorAnoRegistro": [
+      {
+        "anoRegistro": 2016,
+        "totalRegistradas": 667,
+        "sustentaron": {
+          "mismoAno": 12,
+          "ano2017": 384,
+          "ano2018": 215,
+          "ano2019": 45,
+          "masDelay": 11
+        },
+        "tiempoPromedio": "1.5 años"
+      },
+      {
+        "anoRegistro": 2017,
+        "totalRegistradas": 1464,
+        "sustentaron": {
+          "mismoAno": 203,
+          "ano2018": 733,
+          "ano2019": 316,
+          "ano2020": 141,
+          "masDelay": 71
+        },
+        "tiempoPromedio": "1.4 años"
+      },
+      {
+        "anoRegistro": 2018,
+        "totalRegistradas": 1548,
+        "sustentaron": {
+          "mismoAno": 148,
+          "ano2019": 504,
+          "ano2020": 245,
+          "ano2021": 167,
+          "masDelay": 484
+        },
+        "tiempoPromedio": "1.8 años",
+        "note": "290 tesis aún en proceso"
+      },
+      {
+        "anoRegistro": 2019,
+        "totalRegistradas": 1212,
+        "sustentaron": {
+          "mismoAno": 122,
+          "ano2020": 293,
+          "ano2021": 361,
+          "ano2022": 420,
+          "masDelay": 16
+        },
+        "tiempoPromedio": "2.1 años"
+      },
+      {
+        "anoRegistro": 2020,
+        "totalRegistradas": 443,
+        "sustentaron": {
+          "mismoAno": 2,
+          "ano2021": 114,
+          "ano2022": 195,
+          "ano2023": 129,
+          "masDelay": 3
+        },
+        "tiempoPromedio": "2.3 años",
+        "note": "Pandemia COVID-19 retrasó sustentaciones"
+      },
+      {
+        "anoRegistro": 2021,
+        "totalRegistradas": 976,
+        "sustentaron": {
+          "mismoAno": 32,
+          "ano2022": 315,
+          "ano2023": 382,
+          "ano2024": 247,
+          "masDelay": 0
+        },
+        "tiempoPromedio": "2.0 años"
+      },
+      {
+        "anoRegistro": 2022,
+        "totalRegistradas": 1347,
+        "sustentaron": {
+          "mismoAno": 55,
+          "ano2023": 494,
+          "ano2024": 680,
+          "ano2025": 117,
+          "masDelay": 1
+        },
+        "tiempoPromedio": "1.8 años"
+      },
+      {
+        "anoRegistro": 2023,
+        "totalRegistradas": 1289,
+        "sustentaron": {
+          "mismoAno": 55,
+          "ano2024": 938,
+          "ano2025": 293,
+          "masDelay": 3
+        },
+        "tiempoPromedio": "1.2 años",
+        "note": "Mejora significativa en tiempo de sustentación"
+      },
+      {
+        "anoRegistro": 2024,
+        "totalRegistradas": 877,
+        "sustentaron": {
+          "mismoAno": 290,
+          "ano2025": 580,
+          "masDelay": 7
+        },
+        "tiempoPromedio": "0.7 años",
+        "highlight": "33% sustentaron el mismo año - récord histórico"
+      },
+      {
+        "anoRegistro": 2025,
+        "totalRegistradas": 14,
+        "sustentaron": {
+          "mismoAno": 14
+        },
+        "tiempoPromedio": "0.1 años",
+        "note": "Todas las tesis de 2025 ya sustentadas"
+      }
+    ]
+  },
+  "tendencias": {
+    "periodos": [
+      {
+        "periodo": "2016-2017",
+        "fase": "Arranque del sistema",
+        "promedio": 300,
+        "caracteristicas": "Volúmenes bajos, sistema en implementación"
+      },
+      {
+        "periodo": "2018-2019",
+        "fase": "Estabilización",
+        "promedio": 1042,
+        "caracteristicas": "Primer pico de sustentaciones, sistema consolidado"
+      },
+      {
+        "periodo": "2020-2021",
+        "fase": "Impacto pandemia",
+        "promedio": 692,
+        "caracteristicas": "Caída por COVID-19, recuperación gradual"
+      },
+      {
+        "periodo": "2022-2023",
+        "fase": "Recuperación",
+        "promedio": 1044,
+        "caracteristicas": "Retorno a niveles pre-pandemia"
+      },
+      {
+        "periodo": "2024",
+        "fase": "Pico histórico",
+        "promedio": 2157,
+        "caracteristicas": "Esfuerzo masivo para reducir backlog, doble de sustentaciones"
+      },
+      {
+        "periodo": "2025",
+        "fase": "Transición",
+        "promedio": 1004,
+        "caracteristicas": "Últimas sustentaciones del sistema Tipo 3, cierre del sistema tradicional",
+        "partial": true
+      }
+    ]
+  },
+  "metricas": {
+    "tiempoPromedioGeneral": "1.6 años",
+    "tiempoMinimoObservado": "0.1 años (2025)",
+    "tiempoMaximoObservado": "2.3 años (2020)",
+    "tendenciaMejora": true,
+    "descripcionTendencia": "El tiempo promedio de sustentación se ha reducido de 2.3 años (2020) a 0.7 años (2024), indicando mayor eficiencia del sistema",
+    "sustentacionesMinimas": {
+      "year": 2016,
+      "cantidad": 12
+    },
+    "sustentacionesMaximas": {
+      "year": 2024,
+      "cantidad": 2157
+    },
+    "añoMasEficiente": {
+      "year": 2024,
+      "razon": "33% de tesis sustentadas el mismo año de registro + mayor volumen histórico"
+    }
+  },
+  "distribucionMensual2024": {
+    "descripcion": "Distribución estimada de sustentaciones en el año récord",
+    "totalAnual": 2157,
+    "promedioMensual": 180,
+    "note": "Datos estimados basados en patrones históricos"
+  },
+  "insights": [
+    {
+      "type": "success",
+      "title": "2024: Año Récord Histórico",
+      "description": "2024 registró 2,157 sustentaciones, el doble que 2023 y el año con mayor volumen en la historia del sistema."
+    },
+    {
+      "type": "info",
+      "title": "Reducción del Tiempo de Sustentación",
+      "description": "El tiempo promedio entre registro y sustentación se redujo de 2.3 años (2020) a 0.7 años (2024), una mejora del 70%."
+    },
+    {
+      "type": "warning",
+      "title": "Impacto COVID-19",
+      "description": "2020 registró una caída del 30.7% en sustentaciones debido a la pandemia, con el tiempo promedio más alto (2.3 años)."
+    },
+    {
+      "type": "success",
+      "title": "Reducción de Backlog",
+      "description": "El esfuerzo de 2024 procesó backlog de tesis de 2020-2023, con 2,157 sustentaciones completadas."
+    },
+    {
+      "type": "info",
+      "title": "Patrón Típico: 1-2 Años",
+      "description": "El 75% de las tesis se sustentan entre 1 y 2 años después de su registro, con solo 3-7% sustentando el mismo año."
+    },
+    {
+      "type": "warning",
+      "title": "290 Tesis de 2018 en Proceso",
+      "description": "2018 es el único año con tesis aún en estado 'En Proceso' (290 tesis), requiriendo atención especial."
+    }
+  ],
+  "metadata": {
+    "analysisDate": "2025-10-20",
+    "dataSource": "vriunap_pilar3 - tessustens",
+    "sistemaType": "Tipo 3 - Etapa de Sustentaci�n",
+    "note": "Datos de 2025 hasta octubre, proyección anual estimada en 1,205 sustentaciones"
+  }
+}
